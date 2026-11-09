@@ -14,17 +14,17 @@ class Hibira_WR {
 	/** Defaults of every option, without the prefix. */
 	public static function defaults() {
 		return array(
-			'app_id'       => '',
-			'key'          => '',
-			'secret'       => '',
-			'host'         => 'ws.hibira.io',
-			'enabled'      => 'no',
-			'room'         => 'shop',
-			'scope'        => 'products',
-			'products'     => array(),
-			'categories'   => array(),
-			'skip_staff'   => 'yes',
-			'skip_bots'    => 'yes',
+			'app_id'        => '',
+			'key'           => '',
+			'secret'        => '',
+			'host'          => 'ws.hibira.io',
+			'enabled'       => 'no',
+			'room'          => 'shop',
+			'scope'         => 'products',
+			'products'      => array(),
+			'categories'    => array(),
+			'skip_staff'    => 'yes',
+			'skip_bots'     => 'yes',
 			'once_per_pass' => 'yes',
 		);
 	}
@@ -32,10 +32,10 @@ class Hibira_WR {
 	/** An option; HIBIRA_APP_ID / HIBIRA_APP_KEY / HIBIRA_APP_SECRET / HIBIRA_HOST constants win. */
 	public static function get( $name ) {
 		$constants = array(
-			'app_id' => 'HIBIRA_APP_ID',
-			'key'    => 'HIBIRA_APP_KEY',
-			'secret' => 'HIBIRA_APP_SECRET',
-			'host'   => 'HIBIRA_HOST',
+			'app_id'        => 'HIBIRA_APP_ID',
+			'key'           => 'HIBIRA_APP_KEY',
+			'secret'        => 'HIBIRA_APP_SECRET',
+			'host'          => 'HIBIRA_HOST',
 		);
 		if ( isset( $constants[ $name ] ) && defined( $constants[ $name ] ) ) {
 			return (string) constant( $constants[ $name ] );
@@ -108,13 +108,13 @@ class Hibira_WR {
 	/** The valid pass in this browser's cookie, as claims plus the pass itself under "pass". */
 	public static function current_pass() {
 		static $memo = array();
-		$name = self::cookie_name();
+		$name         = self::cookie_name();
 		if ( array_key_exists( $name, $memo ) ) {
 			return $memo[ $name ];
 		}
-		$raw            = isset( $_COOKIE[ $name ] ) ? sanitize_text_field( wp_unslash( $_COOKIE[ $name ] ) ) : '';
-		$claims         = '' === $raw ? null : self::verify( $raw );
-		$memo[ $name ]  = $claims ? $claims + array( 'pass' => $raw ) : null;
+		$raw           = isset( $_COOKIE[ $name ] ) ? sanitize_text_field( wp_unslash( $_COOKIE[ $name ] ) ) : '';
+		$claims        = '' === $raw ? null : self::verify( $raw );
+		$memo[ $name ] = $claims ? $claims + array( 'pass' => $raw ) : null;
 		return $memo[ $name ];
 	}
 
@@ -128,12 +128,12 @@ class Hibira_WR {
 			self::cookie_name(),
 			$pass,
 			array(
-				'expires'  => (int) $expires,
-				'path'     => COOKIEPATH ? COOKIEPATH : '/',
-				'domain'   => COOKIE_DOMAIN ? COOKIE_DOMAIN : '',
-				'secure'   => is_ssl(),
-				'httponly' => true,
-				'samesite' => 'Lax',
+				'expires'       => (int) $expires,
+				'path'          => COOKIEPATH ? COOKIEPATH : '/',
+				'domain'        => COOKIE_DOMAIN ? COOKIE_DOMAIN : '',
+				'secure'        => is_ssl(),
+				'httponly'      => true,
+				'samesite'      => 'Lax',
 			)
 		);
 	}
@@ -143,8 +143,8 @@ class Hibira_WR {
 		$url = self::base_url() . '/wait/' . rawurlencode( trim( self::get( 'key' ) ) ) . '/' . rawurlencode( self::room() );
 		$url = add_query_arg(
 			array(
-				'return' => rawurlencode( $return_url ),
-				'lang'   => self::language(),
+				'return'        => rawurlencode( $return_url ),
+				'lang'          => self::language(),
 			),
 			$url
 		);
@@ -161,10 +161,10 @@ class Hibira_WR {
 	public static function language() {
 		$locale = function_exists( 'determine_locale' ) ? determine_locale() : get_locale();
 		$map    = array(
-			'zh_TW' => 'zh-TW',
-			'zh_HK' => 'zh-TW',
-			'zh_CN' => 'zh-CN',
-			'zh_SG' => 'zh-CN',
+			'zh_TW'         => 'zh-TW',
+			'zh_HK'         => 'zh-TW',
+			'zh_CN'         => 'zh-CN',
+			'zh_SG'         => 'zh-CN',
 		);
 		if ( isset( $map[ $locale ] ) ) {
 			return $map[ $locale ];

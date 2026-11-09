@@ -84,7 +84,7 @@ class Hibira_WR_Checkout {
 		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() ) {
 			return;
 		}
-		throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', wp_strip_all_tags( self::queue_message() ), 403 );
+		throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( wp_strip_all_tags( self::queue_message() ) ), 403 );
 	}
 
 	/** @param WP_Error $errors */
@@ -110,7 +110,7 @@ class Hibira_WR_Checkout {
 		}
 		$why = self::refusal( $order );
 		if ( '' !== $why ) {
-			throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', wp_strip_all_tags( $why ), 403 );
+			throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( wp_strip_all_tags( $why ) ), 403 );
 		}
 		self::record( $order );
 	}

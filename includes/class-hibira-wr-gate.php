@@ -34,7 +34,7 @@ class Hibira_WR_Gate {
 			return;
 		}
 		if ( ! defined( 'DONOTCACHEPAGE' ) ) {
-			define( 'DONOTCACHEPAGE', true );
+			define( 'DONOTCACHEPAGE', true ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound -- the constant page caching plugins read.
 		}
 		nocache_headers();
 		if ( Hibira_WR::bypass() || Hibira_WR::current_pass() ) {
@@ -68,7 +68,7 @@ class Hibira_WR_Gate {
 
 	/** The address of this request, to come back to after the wait. */
 	public static function current_url() {
-		$uri = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/';
+		$uri  = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/';
 		$home = wp_parse_url( home_url() );
 		$port = isset( $home['port'] ) ? ':' . $home['port'] : '';
 		return $home['scheme'] . '://' . $home['host'] . $port . '/' . ltrim( $uri, '/' );

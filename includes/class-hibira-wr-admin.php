@@ -100,15 +100,15 @@ class Hibira_WR_Admin {
 		exit;
 	}
 
-	private static function guard( $action ) {
+	private static function allowed() {
 		if ( ! current_user_can( self::CAP ) ) {
 			wp_die( esc_html__( 'You are not allowed to do this.', 'hibira-waiting-room' ), 403 );
 		}
-		check_admin_referer( $action );
 	}
 
 	public static function save_room() {
-		self::guard( 'hibira_wr_room' );
+		self::allowed();
+		check_admin_referer( 'hibira_wr_room' );
 		$fields = array(
 			'title'            => isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( $_POST['title'] ) ) : '',
 			'admit_per_minute' => isset( $_POST['admit_per_minute'] ) ? max( 1, absint( $_POST['admit_per_minute'] ) ) : 100,
@@ -129,7 +129,8 @@ class Hibira_WR_Admin {
 	}
 
 	public static function set_state() {
-		self::guard( 'hibira_wr_state' );
+		self::allowed();
+		check_admin_referer( 'hibira_wr_state' );
 		$state = isset( $_POST['state'] ) ? sanitize_key( wp_unslash( $_POST['state'] ) ) : '';
 		if ( ! in_array( $state, array( 'open', 'paused', 'closed' ), true ) ) {
 			self::back( __( 'Unknown state.', 'hibira-waiting-room' ), false );
@@ -139,7 +140,8 @@ class Hibira_WR_Admin {
 	}
 
 	public static function admit() {
-		self::guard( 'hibira_wr_admit' );
+		self::allowed();
+		check_admin_referer( 'hibira_wr_admit' );
 		$count = isset( $_POST['count'] ) ? absint( $_POST['count'] ) : 0;
 		if ( $count < 1 ) {
 			self::back( __( 'Enter how many shoppers to let in.', 'hibira-waiting-room' ), false );
@@ -206,12 +208,13 @@ class Hibira_WR_Admin {
 			}
 			echo '</p><dl class="hibira-wr-stats">';
 			$stats = array(
-				__( 'Waiting', 'hibira-waiting-room' )      => isset( $room['waiting'] ) ? $room['waiting'] : 0,
-				__( 'Let in', 'hibira-waiting-room' )       => isset( $room['admitted'] ) ? $room['admitted'] : 0,
-				__( 'Places given', 'hibira-waiting-room' ) => isset( $room['issued'] ) ? $room['issued'] : 0,
-				__( 'Per minute', 'hibira-waiting-room' )   => isset( $room['admit_per_minute'] ) ? $room['admit_per_minute'] : 0,
+				array( __( 'Waiting', 'hibira-waiting-room' ), 'waiting' ),
+				array( __( 'Let in', 'hibira-waiting-room' ), 'admitted' ),
+				array( __( 'Places given', 'hibira-waiting-room' ), 'issued' ),
+				array( __( 'Per minute', 'hibira-waiting-room' ), 'admit_per_minute' ),
 			);
-			foreach ( $stats as $label => $value ) {
+			foreach ( $stats as list( $label, $field ) ) {
+				$value = isset( $room[ $field ] ) ? $room[ $field ] : 0;
 				echo '<div><dt>' . esc_html( $label ) . '</dt><dd>' . esc_html( number_format_i18n( (int) $value ) ) . '</dd></div>';
 			}
 			echo '</dl><div class="hibira-wr-actions">';
@@ -255,7 +258,7 @@ class Hibira_WR_Admin {
 	}
 
 	private static function render_settings() {
-		$p = Hibira_WR::PREFIX;
+		$p      = Hibira_WR::PREFIX;
 		$locked = function ( $constant ) {
 			return defined( $constant ) ? ' disabled' : '';
 		};

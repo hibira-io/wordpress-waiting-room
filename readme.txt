@@ -8,7 +8,7 @@ Stable tag: 0.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A fair virtual queue for product drops and flash sales. Shoppers wait their turn, come back with a signed pass, and the pass is checked again at checkout.
+A fair queue for WooCommerce drops and flash sales: shoppers wait their turn, then a signed pass is checked at add to cart and checkout.
 
 == Description ==
 
