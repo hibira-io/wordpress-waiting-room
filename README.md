@@ -1,1 +1,50 @@
-# wordpress-waiting-room
+# Hibira Waiting Room for WooCommerce
+
+A fair virtual queue for product drops and flash sales on WooCommerce. Shoppers
+without a pass wait their turn on a [Hibira](https://hibira.io) waiting page,
+come back with a pass signed with your app secret, and the pass is checked
+again at add to cart and at checkout.
+
+## How it works
+
+```
+shopper ──► protected page (no valid pass) ──► 302 to https://ws.hibira.io/wait/KEY/ROOM?return=…
+waiting page ──► place in line, live updates ──► your turn: back to the page with ?hibira_pass=…
+plugin ──► checks the HMAC with the app secret, stores an HttpOnly cookie, redirects to the clean URL
+add to cart / checkout ──► pass checked again; the order records the place in line (once per place)
+```
+
+- `includes/class-hibira-wr-pass.php`: offline pass check (format in
+  pusher-server `docs/waiting-rooms.md`).
+- `includes/class-hibira-wr-gate.php`: the redirect on product, shop, cart and
+  checkout pages (`template_redirect`).
+- `includes/class-hibira-wr-checkout.php`: add to cart (classic and Store API)
+  and checkout (classic and block) checks, one order per place.
+- `includes/class-hibira-wr-admin.php`: WooCommerce → Waiting room, room
+  controls through the signed API.
+
+Filters: `hibira_wr_bypass`, `hibira_wr_protected_request`,
+`hibira_wr_waiting_page_url`, `hibira_wr_secrets` (add the old secret during a
+rotation), `hibira_wr_client`.
+
+## Develop
+
+```sh
+php tests/run.php                                         # unit tests
+HIBIRA_TEST_HOST=http://127.0.0.1:6001 php tests/run.php  # plus a round trip against a local pusher-server
+```
+
+Local server: `STANDALONE_MODE=true ENVIRONMENT=development SERVER_ADDR=127.0.0.1:6001 PUSHER_APP_ID=wp-local PUSHER_APP_KEY=wp-local-key PUSHER_APP_SECRET=wp-local-secret-0123456789abcdef pusher serve`.
+`tests/e2e/waiting-room.cjs` drives a real WordPress + WooCommerce site with
+Playwright (see the header of the file).
+
+Release: bump `Version` in `hibira-waiting-room.php` and `Stable tag` in
+`readme.txt`, update `CHANGELOG.md`, then publish a GitHub Release tagged
+`v<version>`; the workflow attaches `hibira-waiting-room.zip`.
+
+## 中文摘要
+
+WooCommerce 排隊等候室外掛：搶購、限量開賣時，沒有通行證（pass）的顧客會被導到 Hibira 的託管等候頁排隊，
+輪到時帶著用 app secret 簽名的 pass 回到商店；外掛在伺服器端驗證 pass、存成 HttpOnly cookie，並在加入購物車與結帳
+（傳統結帳與區塊結帳）時再驗一次，每個排隊號碼只能下一張已付款訂單。可設定只保護指定商品/分類、只保護結帳或整個商店；
+在「WooCommerce → 等候室」可看即時人數、開啟/暫停/關閉、設定開始時間與手動放行。
