@@ -6,3 +6,4 @@ CHANGELOG.md export-ignore
 .gitattributes export-ignore
 translations export-ignore
 phpcs.xml.dist export-ignore
+.wordpress-org export-ignore

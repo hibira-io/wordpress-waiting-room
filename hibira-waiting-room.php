@@ -8,7 +8,7 @@
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
  * WC requires at least: 8.0
- * WC tested up to:      10.3
+ * WC tested up to:      11.2
  * Author:               Hibira
  * Author URI:           https://hibira.io/?utm_source=woocommerce&utm_medium=plugin&utm_campaign=waiting-room
  * License:              GPL-2.0-or-later

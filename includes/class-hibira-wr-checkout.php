@@ -59,8 +59,9 @@ class Hibira_WR_Checkout {
 		return '';
 	}
 
-	public static function queue_message() {
-		$url = Hibira_WR::waiting_page_url( wc_get_checkout_url() );
+	/** @param string $return_url Where the shopper comes back to; the checkout when empty. */
+	public static function queue_message( $return_url = '' ) {
+		$url = Hibira_WR::waiting_page_url( '' === $return_url ? wc_get_checkout_url() : $return_url );
 		/* translators: %s: link to the waiting room. */
 		return sprintf( __( 'This sale uses a waiting room so everyone gets a fair turn. Please %s first; you will come back here when it is your turn.', 'hibira-waiting-room' ), '<a href="' . esc_url( $url ) . '">' . esc_html__( 'join the waiting room', 'hibira-waiting-room' ) . '</a>' );
 	}
@@ -72,7 +73,7 @@ class Hibira_WR_Checkout {
 		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() ) {
 			return $passed;
 		}
-		wc_add_notice( self::queue_message(), 'error' );
+		wc_add_notice( self::queue_message( (string) get_permalink( $product_id ) ), 'error' );
 		return false;
 	}
 
@@ -84,7 +85,7 @@ class Hibira_WR_Checkout {
 		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() ) {
 			return;
 		}
-		throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( wp_strip_all_tags( self::queue_message() ) ), 403 );
+		throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( wp_strip_all_tags( self::queue_message( (string) get_permalink( $product->get_parent_id() ? $product->get_parent_id() : $product->get_id() ) ) ) ), 403 );
 	}
 
 	/** @param WP_Error $errors */

@@ -58,6 +58,15 @@ A pass can be copied to another browser while it is valid, so the plugin records
 
 They go through the waiting room the next time they open a protected page or place an order.
 
+== Screenshots ==
+
+1. Shoppers without a pass wait on the hosted waiting page and see their place in line move live.
+2. WooCommerce > Waiting room: live counters, open, pause, close and let shoppers in.
+3. The waiting page follows the site language (7 languages) and the visitor's dark mode.
+4. A place in line that already bought is refused at checkout (checkout block shown).
+5. Adding a waiting room product without a pass shows a link to join the line.
+6. The order shows the shopper's place in line.
+
 == Changelog ==
 
 = 0.1.0 =

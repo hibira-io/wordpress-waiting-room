@@ -5,6 +5,9 @@ without a pass wait their turn on a [Hibira](https://hibira.io) waiting page,
 come back with a pass signed with your app secret, and the pass is checked
 again at add to cart and at checkout.
 
+![Waiting page](docs/waiting-page.png)
+![WooCommerce > Waiting room](docs/admin.png)
+
 ## How it works
 
 ```
@@ -36,11 +39,17 @@ HIBIRA_TEST_HOST=http://127.0.0.1:6001 php tests/run.php  # plus a round trip ag
 
 Local server: `STANDALONE_MODE=true ENVIRONMENT=development SERVER_ADDR=127.0.0.1:6001 PUSHER_APP_ID=wp-local PUSHER_APP_KEY=wp-local-key PUSHER_APP_SECRET=wp-local-secret-0123456789abcdef pusher serve`.
 `tests/e2e/waiting-room.cjs` drives a real WordPress + WooCommerce site with
-Playwright (see the header of the file).
+Playwright (setup in the header of the file): queue, admit from the admin
+page, pass cookie, block checkout, one order per place, add to cart refused
+without a pass (classic and Store API), search engines and unprotected
+products not affected.
 
 Release: bump `Version` in `hibira-waiting-room.php` and `Stable tag` in
 `readme.txt`, update `CHANGELOG.md`, then publish a GitHub Release tagged
-`v<version>`; the workflow attaches `hibira-waiting-room.zip`.
+`v<version>`; `release` attaches `hibira-waiting-room.zip` and
+`wporg-deploy` publishes trunk, the tag and `.wordpress-org/` assets to
+WordPress.org over SVN (repository secret `SVN_PASSWORD`, once the plugin is
+approved).
 
 ## 中文摘要
 
