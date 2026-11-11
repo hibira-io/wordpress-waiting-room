@@ -66,6 +66,7 @@ They go through the waiting room the next time they open a protected page or pla
 4. A place in line that already bought is refused at checkout (checkout block shown).
 5. Adding a waiting room product without a pass shows a link to join the line.
 6. The order shows the shopper's place in line.
+7. The waiting page with your own logo, colour and message.
 
 == Changelog ==
 

@@ -33,6 +33,9 @@ class Hibira_WR_Admin {
 		wp_enqueue_style( 'hibira-wr-admin', HIBIRA_WR_URL . 'assets/css/admin.css', array(), HIBIRA_WR_VERSION );
 		wp_enqueue_script( 'wc-enhanced-select' );
 		wp_enqueue_style( 'woocommerce_admin_styles' );
+		wp_enqueue_style( 'wp-color-picker' );
+		wp_enqueue_script( 'wp-color-picker' );
+		wp_add_inline_script( 'wp-color-picker', 'jQuery(function($){$(".hibira-wr-color").wpColorPicker();});' );
 	}
 
 	public static function register() {
@@ -114,7 +117,15 @@ class Hibira_WR_Admin {
 			'admit_per_minute' => isset( $_POST['admit_per_minute'] ) ? max( 1, absint( $_POST['admit_per_minute'] ) ) : 100,
 			'pass_ttl_seconds' => isset( $_POST['pass_minutes'] ) ? min( 1440, max( 1, absint( $_POST['pass_minutes'] ) ) ) * 60 : 1800,
 			'return_urls'      => array( trailingslashit( home_url() ) ),
+			'logo_url'         => isset( $_POST['logo_url'] ) ? esc_url_raw( trim( wp_unslash( $_POST['logo_url'] ) ), array( 'https', 'http' ) ) : '',
+			'brand_color'      => isset( $_POST['brand_color'] ) ? self::hex_color( sanitize_text_field( wp_unslash( $_POST['brand_color'] ) ) ) : '',
+			'message'          => isset( $_POST['message'] ) ? mb_substr( sanitize_textarea_field( wp_unslash( $_POST['message'] ) ), 0, 600 ) : '',
+			'theme'            => isset( $_POST['theme'] ) ? sanitize_key( wp_unslash( $_POST['theme'] ) ) : 'auto',
+			'hide_powered_by'  => ! empty( $_POST['hide_powered_by'] ),
 		);
+		if ( ! in_array( $fields['theme'], array( 'auto', 'light', 'dark' ), true ) ) {
+			$fields['theme'] = 'auto';
+		}
 		$starts = isset( $_POST['starts_at'] ) ? sanitize_text_field( wp_unslash( $_POST['starts_at'] ) ) : '';
 		if ( '' === $starts ) {
 			$fields['starts_at'] = '';
@@ -126,6 +137,15 @@ class Hibira_WR_Admin {
 		}
 		$res = Hibira_WR::client()->save_room( Hibira_WR::room(), $fields );
 		self::back( is_wp_error( $res ) ? $res->get_error_message() : __( 'Waiting room saved on Hibira.', 'hibira-waiting-room' ), ! is_wp_error( $res ) );
+	}
+
+	/** A colour as #rrggbb, or '' when it is not one. */
+	private static function hex_color( $value ) {
+		$color = (string) sanitize_hex_color( '#' . ltrim( trim( (string) $value ), '#' ) );
+		if ( 4 === strlen( $color ) ) {
+			$color = '#' . $color[1] . $color[1] . $color[2] . $color[2] . $color[3] . $color[3];
+		}
+		return strtolower( $color );
 	}
 
 	public static function set_state() {
@@ -169,7 +189,7 @@ class Hibira_WR_Admin {
 			delete_transient( 'hibira_wr_notice_' . get_current_user_id() );
 		}
 		echo '<div class="wrap hibira-wr">';
-		echo '<h1>' . esc_html__( 'Waiting room', 'hibira-waiting-room' ) . '</h1>';
+		echo '<h1 class="hibira-wr-title"><img src="' . esc_url( HIBIRA_WR_URL . 'assets/images/hibira-icon.png' ) . '" width="32" height="32" alt=""> ' . esc_html__( 'Hibira Waiting Room', 'hibira-waiting-room' ) . '</h1>';
 		echo '<p class="hibira-wr-lead">' . esc_html__( 'When a drop or sale brings more shoppers than your store can serve, they wait their turn on a Hibira waiting page and are let in at the rate you choose. Their pass is checked again when they add to cart and at checkout.', 'hibira-waiting-room' ) . '</p>';
 		if ( $notice ) {
 			echo '<div class="notice ' . ( $notice[1] ? 'notice-success' : 'notice-error' ) . ' is-dismissible"><p>' . esc_html( $notice[0] ) . '</p></div>';
@@ -253,8 +273,33 @@ class Hibira_WR_Admin {
 		echo '<tr><th scope="row"><label for="hibira-wr-starts">' . esc_html__( 'Line starts moving at', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-starts" name="starts_at" type="datetime-local" value="' . esc_attr( $starts ) . '"><p class="description">' . esc_html__( 'Optional, in the site\'s time zone. Shoppers who arrive earlier keep their place in order of arrival.', 'hibira-waiting-room' ) . '</p></td></tr>';
 		echo '<tr><th scope="row"><label for="hibira-wr-ttl">' . esc_html__( 'Pass valid for', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-ttl" name="pass_minutes" type="number" min="1" max="1440" class="small-text" value="' . esc_attr( isset( $room['pass_ttl_seconds'] ) ? (int) ( $room['pass_ttl_seconds'] / 60 ) : 30 ) . '"> ' . esc_html__( 'minutes after their turn comes, to shop and check out.', 'hibira-waiting-room' ) . '</td></tr>';
 		echo '</table>';
+		self::render_look( $room );
 		submit_button( $new ? __( 'Create the waiting room', 'hibira-waiting-room' ) : __( 'Save room', 'hibira-waiting-room' ), 'primary', 'submit', false );
 		echo '</form></div>';
+	}
+
+	/** The waiting page's look: logo, colour, message, theme and the "Powered by" line. */
+	private static function render_look( $room ) {
+		$value = function ( $field, $fallback = '' ) use ( $room ) {
+			return isset( $room[ $field ] ) && '' !== $room[ $field ] ? $room[ $field ] : $fallback;
+		};
+		echo '<h3>' . esc_html__( 'Waiting page look', 'hibira-waiting-room' ) . '</h3><table class="form-table" role="presentation">';
+		echo '<tr><th scope="row"><label for="hibira-wr-logo">' . esc_html__( 'Logo', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-logo" name="logo_url" type="url" class="regular-text" maxlength="512" placeholder="https://" value="' . esc_attr( $value( 'logo_url' ) ) . '"><p class="description">' . esc_html__( 'An https address of your logo image, for example from the Media Library. Empty shows your store title only.', 'hibira-waiting-room' ) . '</p></td></tr>';
+		echo '<tr><th scope="row"><label for="hibira-wr-color">' . esc_html__( 'Brand colour', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-color" name="brand_color" class="hibira-wr-color" value="' . esc_attr( $value( 'brand_color' ) ) . '"><p class="description">' . esc_html__( 'Used for the progress bar and buttons. Empty keeps the Hibira red.', 'hibira-waiting-room' ) . '</p></td></tr>';
+		echo '<tr><th scope="row"><label for="hibira-wr-message">' . esc_html__( 'Message', 'hibira-waiting-room' ) . '</label></th><td><textarea id="hibira-wr-message" name="message" rows="3" class="large-text" maxlength="600">' . esc_textarea( $value( 'message' ) ) . '</textarea><p class="description">' . esc_html__( 'Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order.', 'hibira-waiting-room' ) . '</p></td></tr>';
+		$theme  = $value( 'theme', 'auto' );
+		$themes = array(
+			'auto'  => __( 'Follow the shopper\'s device', 'hibira-waiting-room' ),
+			'light' => __( 'Light', 'hibira-waiting-room' ),
+			'dark'  => __( 'Dark', 'hibira-waiting-room' ),
+		);
+		echo '<tr><th scope="row">' . esc_html__( 'Theme', 'hibira-waiting-room' ) . '</th><td><fieldset>';
+		foreach ( $themes as $key => $label ) {
+			echo '<label><input type="radio" name="theme" value="' . esc_attr( $key ) . '"' . checked( $theme, $key, false ) . '> ' . esc_html( $label ) . '</label><br>';
+		}
+		echo '</fieldset></td></tr>';
+		echo '<tr><th scope="row">' . esc_html__( 'Hibira credit', 'hibira-waiting-room' ) . '</th><td><label><input type="checkbox" name="hide_powered_by" value="1"' . checked( ! empty( $room['hide_powered_by'] ), true, false ) . '> ' . esc_html__( 'Hide "Powered by Hibira" on the waiting page', 'hibira-waiting-room' ) . '</label><p class="description">' . esc_html__( 'Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked.', 'hibira-waiting-room' ) . '</p></td></tr>';
+		echo '</table>';
 	}
 
 	private static function render_settings() {

@@ -1,3 +1,5 @@
+.hibira-wr .hibira-wr-title { display: flex; align-items: center; gap: 10px; }
+.hibira-wr .hibira-wr-title img { border-radius: 6px; flex: none; }
 .hibira-wr .hibira-wr-lead { max-width: 60em; font-size: 14px; }
 .hibira-wr-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 4px 20px 16px; margin: 16px 0; max-width: 960px; box-sizing: border-box; }
 .hibira-wr-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 12px 0 16px; }
