@@ -14,6 +14,7 @@ const HIBIRA = process.env.HIBIRA_URL || 'http://127.0.0.1:6001';
 const OUT = process.argv[2] || '.';
 const ROOM = process.env.ROOM || 'winter-drop-' + Date.now().toString(36);
 const PRODUCT = SITE + '/product/winter-drop-sneaker/';
+const LOGO = process.env.LOGO || SITE + '/wp-content/uploads/demo/northwind-logo.png';
 
 function expect(ok, what) {
   if (!ok) throw new Error('expected: ' + what);
@@ -82,6 +83,25 @@ let current = null;
   await admin.waitForSelector('.hibira-wr-state-paused');
   expect(true, 'room created and paused from the admin page');
 
+  // The waiting page's look, saved on Hibira through the room form.
+  await admin.fill('#hibira-wr-logo', LOGO);
+  await admin.waitForSelector('.wp-picker-container');
+  await admin.evaluate(() => window.jQuery('#hibira-wr-color').wpColorPicker('color', '#2f6fed'));
+  await admin.fill('#hibira-wr-message', 'Winter Drop sneakers: 2 pairs per order. Thanks for waiting!');
+  await admin.check('input[name="theme"][value="light"]');
+  await admin.check('input[name="hide_powered_by"]');
+  await admin.click('text=Save room');
+  await admin.waitForSelector('.notice-success');
+  const look = await admin.evaluate(() => ({
+    logo: document.querySelector('#hibira-wr-logo').value,
+    color: document.querySelector('#hibira-wr-color').value,
+    theme: document.querySelector('input[name="theme"]:checked').value,
+    hide: document.querySelector('input[name="hide_powered_by"]').checked,
+  }));
+  expect(look.logo === LOGO && look.color === '#2f6fed' && look.theme === 'light' && look.hide, 'look saved on Hibira and read back (' + JSON.stringify(look) + ')');
+  expect((await admin.locator('h1.hibira-wr-title img').count()) === 1, 'settings page has the Hibira header');
+  await shot(admin, 'admin-look');
+
   // Shopper A and B open the drop and land in the queue.
   const ctxA = await browser.newContext({ viewport: { width: 1280, height: 860 } });
   const a = await ctxA.newPage();
@@ -90,6 +110,8 @@ let current = null;
   await a.waitForURL((u) => u.href.startsWith(HIBIRA + '/wait/wp-local-key/' + ROOM));
   expect(new URL(a.url()).searchParams.get('return') === PRODUCT, 'redirected to the waiting page with return = product URL');
   await a.waitForTimeout(2500);
+  const page = await a.evaluate(() => ({ img: [...document.images].map((i) => i.src), text: document.body.innerText }));
+  expect(page.img.includes(LOGO) && page.text.includes('2 pairs per order') && !/Powered by/i.test(page.text), 'waiting page shows the logo and message, without Powered by');
   await shot(a, 'waiting-page-en-desktop');
 
   const ctxB = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });

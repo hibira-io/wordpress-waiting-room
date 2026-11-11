@@ -38,7 +38,8 @@ class Hibira_WR_Client {
 
 	/**
 	 * Creates or changes a room. Fields: admit_per_minute, state, starts_at,
-	 * burst, pass_ttl_seconds, title, return_urls.
+	 * burst, pass_ttl_seconds, title, return_urls, and the page's look:
+	 * logo_url, brand_color, message, theme, hide_powered_by.
 	 *
 	 * @return array|WP_Error
 	 */

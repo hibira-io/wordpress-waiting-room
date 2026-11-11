@@ -24,7 +24,8 @@ add to cart / checkout ──► pass checked again; the order records the place
 - `includes/class-hibira-wr-checkout.php`: add to cart (classic and Store API)
   and checkout (classic and block) checks, one order per place.
 - `includes/class-hibira-wr-admin.php`: WooCommerce → Waiting room, room
-  controls through the signed API.
+  controls and the waiting page look (logo, brand colour, message, theme,
+  hiding "Powered by Hibira" on paid plans) through the signed API.
 
 Filters: `hibira_wr_bypass`, `hibira_wr_protected_request`,
 `hibira_wr_waiting_page_url`, `hibira_wr_secrets` (add the old secret during a
@@ -56,4 +57,4 @@ approved).
 WooCommerce 排隊等候室外掛：搶購、限量開賣時，沒有通行證（pass）的顧客會被導到 Hibira 的託管等候頁排隊，
 輪到時帶著用 app secret 簽名的 pass 回到商店；外掛在伺服器端驗證 pass、存成 HttpOnly cookie，並在加入購物車與結帳
 （傳統結帳與區塊結帳）時再驗一次，每個排隊號碼只能下一張已付款訂單。可設定只保護指定商品/分類、只保護結帳或整個商店；
-在「WooCommerce → 等候室」可看即時人數、開啟/暫停/關閉、設定開始時間與手動放行。
+在「WooCommerce → 等候室」可看即時人數、開啟/暫停/關閉、設定開始時間與手動放行，也能設定等候頁的 Logo、品牌色、說明文字、淺色/深色主題，付費方案可隱藏「Powered by Hibira」。

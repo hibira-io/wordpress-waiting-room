@@ -202,3 +202,48 @@ msgstr ""
 
 msgid "ws.hibira.io unless your app lives in another cluster."
 msgstr ""
+
+msgid "Hibira Waiting Room"
+msgstr ""
+
+msgid "Waiting page look"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "An https address of your logo image, for example from the Media Library. Empty shows your store title only."
+msgstr ""
+
+msgid "Brand colour"
+msgstr ""
+
+msgid "Used for the progress bar and buttons. Empty keeps the Hibira red."
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order."
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Follow the shopper's device"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Hibira credit"
+msgstr ""
+
+msgid "Hide \"Powered by Hibira\" on the waiting page"
+msgstr ""
+
+msgid "Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked."
+msgstr ""
