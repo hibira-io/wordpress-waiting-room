@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - Waiting page look in WooCommerce → Waiting room: logo, brand colour, message, light/dark theme, and hiding "Powered by Hibira" on paid waiting room plans. Saved on the Hibira room.
 - The settings page shows a small Hibira header.
