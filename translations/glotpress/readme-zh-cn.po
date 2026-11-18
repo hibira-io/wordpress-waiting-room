@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "A fair queue for WooCommerce drops and flash sales: shoppers wait their turn, then a signed pass is checked at add to cart and checkout."
+msgstr "为 WooCommerce 新品发售和限时抢购打造的公平排队：顾客依序等候，加入购物车和结账时都会检查已签名的通行证。"
+
+msgid "When a drop, a limited release or a flash sale brings more shoppers than your store can serve, checkout slows down for everyone and the fastest bots win. Hibira Waiting Room puts a fair line in front of it."
+msgstr "当新品发售、限量款或限时抢购带来超出商店承受能力的顾客时，所有人的结账都会变慢，最快的机器人会抢走商品。Hibira Waiting Room 在前面排起一条公平的队伍。"
+
+msgid "Shoppers who open a protected page without a pass go to a hosted waiting page. They see their place in line, the number of people ahead and an estimated wait, updated live. Refreshing keeps their place."
+msgstr "没有通行证就打开受保护页面的顾客，会被带到托管的等候页面。他们能实时看到自己的排队号码、前面的人数和预计等待时间。刷新页面也不会失去位置。"
+
+msgid "You choose how many shoppers are let in per minute. When it is their turn they come back to your store with a pass signed with your app's secret, which the plugin checks on your server."
+msgstr "每分钟放行多少位顾客由你决定。轮到时，顾客会带着用你的应用 Secret 签名的通行证回到商店，插件在你的服务器上检查它。"
+
+msgid "The pass is checked again when they add a protected product to the cart and when they place the order, in the classic checkout and the checkout block. Each place in line can check out once."
+msgstr "顾客把受保护的商品加入购物车和下单时，会再次检查通行证，经典结账和结账区块都支持。每个排队号码只能结账一次。"
+
+msgid "Protect only some products and categories, checkout only, or the whole shop."
+msgstr "可以只保护部分商品和分类、只保护结账，或保护整个商店。"
+
+msgid "Open, pause or close the room (sold out), set a start time and let more shoppers in by hand from WooCommerce &gt; Waiting room. Live counters show how many are waiting."
+msgstr "在 WooCommerce &gt; 等候室 中开放、暂停或关闭等候室（售罄），设定开始时间，并手动放行更多顾客。实时计数器显示有多少人在等候。"
+
+msgid "The waiting page speaks English, Traditional and Simplified Chinese, Japanese, Korean, Thai and Vietnamese, following your site language."
+msgstr "等候页面支持英文、繁体中文、简体中文、日文、韩文、泰文和越南文，跟随你网站的语言。"
+
+msgid "Shop managers can skip the line, and search engines can still read protected product pages (they cannot buy)."
+msgstr "商店管理员不用排队，搜索引擎仍可读取受保护的商品页面（但不能购买）。"
+
+msgid "The plugin adds almost nothing to your pages: the waiting happens on Hibira, so your server only sees shoppers whose turn has come."
+msgstr "插件几乎不增加页面负担：排队发生在 Hibira 上，你的服务器只会看到已经轮到的顾客。"
+
+msgid "This plugin uses Hibira (https://hibira.io), a realtime service, to run the waiting room."
+msgstr "本插件使用实时服务 Hibira (https://hibira.io) 来运行等候室。"
+
+msgid "Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser."
+msgstr "没有通行证的顾客会被重定向到你的 Hibira 应用主机（默认 ws.hibira.io）上的等候页面。作为访问的一部分，Hibira 会收到他们想打开的地址（用于把他们送回来）、IP 地址和浏览器信息，并把排队号码保存在顾客的浏览器中。"
+
+msgid "From WooCommerce &gt; Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent."
+msgstr "在 WooCommerce &gt; 等候室 中，你的服务器会把等候室设置（标题、放行速度、开始时间、通行证有效期、商店地址，以及等候页面外观：标志地址、颜色、提示文字和主题）发送到 Hibira 的 HTTP API，并读取等候室的计数。不会发送任何顾客或订单数据。"
+
+msgid "Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira."
+msgstr "通行证在你的服务器上用应用 Secret 检查；检查通行证不会向 Hibira 发送任何内容。"
+
+msgid "Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy"
+msgstr "服务条款：https://hibira.io/legal/terms — 隐私政策：https://hibira.io/legal/privacy"
+
+msgid "Install and activate the plugin. WooCommerce is required."
+msgstr "安装并启用插件。需要 WooCommerce。"
+
+msgid "Create an app at https://hibira.io. The Free plan works."
+msgstr "在 https://hibira.io 创建应用。免费方案即可使用。"
+
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
+msgstr "前往 WooCommerce &gt; 等候室，输入 App ID、Key 和 Secret，选择哪些页面需要通行证，然后保存。"
+
+msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
+msgstr "选择每分钟放行多少位顾客，然后按“创建等候室”。"
+
+msgid "Before the sale, tick Send shoppers through the waiting room and save. Untick it afterwards."
+msgstr "开卖前勾选“让顾客先进等候室排队”并保存。结束后取消勾选。"
+
+msgid "You can also define <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> and <code>HIBIRA_APP_SECRET</code> in wp-config.php."
+msgstr "也可以在 wp-config.php 中定义 <code>HIBIRA_APP_ID</code>、<code>HIBIRA_APP_KEY</code> 和 <code>HIBIRA_APP_SECRET</code>。"
+
+msgid "Does it work with page caching?"
+msgstr "能和页面缓存一起使用吗？"
+
+msgid "Protected pages are sent with no-cache headers and <code>DONOTCACHEPAGE</code>, which caching plugins respect. If a CDN or host cache serves product pages without asking WordPress, exclude the protected product pages from it, or protect checkout only (checkout is never cached)."
+msgstr "受保护的页面会带上 no-cache 标头和 <code>DONOTCACHEPAGE</code>，缓存插件会遵守。如果 CDN 或主机缓存不经过 WordPress 就直接提供商品页面，请把受保护的商品页面排除在缓存之外，或只保护结账（结账页面从不缓存）。"
+
+msgid "Can someone share a pass?"
+msgstr "通行证可以分享给别人吗？"
+
+msgid "A pass can be copied to another browser while it is valid, so the plugin records the place in line on the order and refuses a second paid order with the same place."
+msgstr "通行证在有效期内可以复制到其他浏览器，所以插件会在订单上记录排队号码，并拒绝同一号码的第二笔已付款订单。"
+
+msgid "What happens to shoppers already in the cart when I turn it on?"
+msgstr "开启时已经把商品放进购物车的顾客会怎样？"
+
+msgid "They go through the waiting room the next time they open a protected page or place an order."
+msgstr "他们下次打开受保护页面或下单时，会先经过等候室。"
+
+msgid "Shoppers without a pass wait on the hosted waiting page and see their place in line move live."
+msgstr "没有通行证的顾客在托管的等候页面等候，实时看到自己的排队号码前进。"
+
+msgid "WooCommerce &gt; Waiting room: live counters, open, pause, close and let shoppers in."
+msgstr "WooCommerce &gt; 等候室：实时计数器，开放、暂停、关闭和放行顾客。"
+
+msgid "The waiting page follows the site language (7 languages) and the visitor's dark mode."
+msgstr "等候页面跟随网站语言（7 种语言）和访客的深色模式。"
+
+msgid "A place in line that already bought is refused at checkout (checkout block shown)."
+msgstr "已经购买过的排队号码在结账时会被拒绝（图为结账区块）。"
+
+msgid "Adding a waiting room product without a pass shows a link to join the line."
+msgstr "没有通行证就加入等候室商品时，会显示加入排队的链接。"
+
+msgid "The order shows the shopper's place in line."
+msgstr "订单上会显示顾客的排队号码。"
+
+msgid "The waiting page with your own logo, colour and message."
+msgstr "使用你自己的标志、颜色和提示文字的等候页面。"
+
+msgid "External services"
+msgstr "外部服务"
+
+msgid "First release: waiting room for products, categories, checkout or the whole shop; pass checked at add to cart and checkout (classic and block); one order per place in line; room controls and live counters in WooCommerce."
+msgstr "首个版本：可用于商品、分类、结账或整个商店的等候室；加入购物车和结账时检查通行证（经典和区块）；每个排队号码一笔订单；在 WooCommerce 中控制等候室并查看实时计数。"
+
+msgid "The settings page shows a small Hibira header."
+msgstr "设置页面显示一个小的 Hibira 标头。"
+
+msgid "Waiting page look in WooCommerce &gt; Waiting room: your logo, brand colour, message, light or dark theme, and hiding \"Powered by Hibira\" on paid waiting room plans."
+msgstr "在 WooCommerce &gt; 等候室 中设置等候页面外观：标志、品牌颜色、提示文字、浅色或深色主题，以及在付费等候室方案中隐藏“Powered by Hibira”。"
+

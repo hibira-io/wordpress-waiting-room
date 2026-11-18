@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "Any product in these categories"
+msgstr "これらのカテゴリーのすべての商品"
+
+msgid "App ID"
+msgstr "App ID"
+
+msgid "Categories"
+msgstr "カテゴリー"
+
+msgid "Checkout only"
+msgstr "チェックアウトのみ"
+
+msgid "Close (sold out)"
+msgstr "終了（完売）"
+
+msgid "Closed"
+msgstr "終了"
+
+msgid "Closed: no new places (sold out). Passes already given stay valid."
+msgstr "終了：新しい整理番号は発行しません（完売）。発行済みのパスは期限まで有効です。"
+
+msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
+msgstr "%s で無料のアプリを作成し、App ID・Key・Secret をコピーしてください。パスは Secret で署名されるため、検証できるのはあなたのストアだけです。"
+
+msgid "Create the waiting room"
+msgstr "待合室を作成"
+
+msgid "Each place in line can check out once"
+msgstr "整理番号ごとにチェックアウトは 1 回まで"
+
+msgid "Enter how many shoppers to let in."
+msgstr "入場させる人数を入力してください。"
+
+msgid "Hibira answered %1$d: %2$s"
+msgstr "Hibira の応答 %1$d：%2$s"
+
+msgid "Hibira app"
+msgstr "Hibira アプリ"
+
+msgid "Host"
+msgstr "ホスト"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "Let %s more shopper in."
+msgid_plural "Let %s more shoppers in."
+msgstr[0] "さらに %s 人を入場させました。"
+
+msgid "Let in"
+msgstr "入場させる"
+
+msgid "Let in now"
+msgstr "今すぐ入場"
+
+msgid "Let in per minute"
+msgstr "1 分あたりの入場数"
+
+msgid "Letters, digits, - and _. Use a new name for each drop to start a fresh line."
+msgstr "英字・数字・- と _。販売ごとに新しい名前にすると、新しい列から始まります。"
+
+msgid "Line starts moving at"
+msgstr "列が動き始める日時"
+
+msgid "Only the products and categories below (their pages, add to cart and checkout)"
+msgstr "下の商品とカテゴリーのみ（商品ページ、カートに追加、チェックアウト）"
+
+msgid "Open"
+msgstr "受付中"
+
+msgid "Open: the line moves at your rate."
+msgstr "受付中：設定した速度で列が進みます。"
+
+msgid "Optional, in the site's time zone. Shoppers who arrive earlier keep their place in order of arrival."
+msgstr "任意。サイトのタイムゾーンで指定します。それより前に来たお客様は到着順に並びます。"
+
+msgid "Or define HIBIRA_APP_SECRET in wp-config.php to keep it out of the database."
+msgstr "wp-config.php で HIBIRA_APP_SECRET を定義すると、データベースに保存せずに済みます。"
+
+msgid "Pages"
+msgstr "ページ"
+
+msgid "Pass valid for"
+msgstr "パスの有効時間"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Paused: shoppers keep their place, nobody is let in."
+msgstr "一時停止中：順番はそのままで、入場は止まります。"
+
+msgid "Per minute"
+msgstr "1 分あたり"
+
+msgid "Places given"
+msgstr "発行済み番号"
+
+msgid "Preview the waiting page"
+msgstr "待合ページをプレビュー"
+
+msgid "Products"
+msgstr "商品"
+
+msgid "Room \"%s\""
+msgstr "待合室「%s」"
+
+msgid "Room name"
+msgstr "待合室の名前"
+
+msgid "Roughly how many shoppers your checkout handles per minute."
+msgstr "チェックアウトが 1 分間に処理できるおおよその人数です。"
+
+msgid "Rules"
+msgstr "ルール"
+
+msgid "Save room"
+msgstr "待合室を保存"
+
+msgid "Saved. Leave empty to keep it."
+msgstr "保存済み。空欄のままなら変更しません。"
+
+msgid "Search engines can still read product pages (they cannot buy)"
+msgstr "検索エンジンは商品ページを読めます（購入はできません）"
+
+msgid "Search for a product…"
+msgstr "商品を検索…"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid "Send shoppers through the waiting room"
+msgstr "お客様を待合室に並ばせる"
+
+msgid "Set the App ID, Key and Secret first."
+msgstr "先に App ID・Key・Secret を設定してください。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Shop managers skip the line"
+msgstr "ショップ管理者は並ばない"
+
+msgid "The line starts moving at %s."
+msgstr "列は %s に動き始めます。"
+
+msgid "The whole shop: shop, product, cart and checkout pages"
+msgstr "ストア全体：ショップ、商品、カート、チェックアウトのページ"
+
+msgid "This place in line has already been used for an order. Each place in the waiting room can check out once."
+msgstr "この整理番号はすでに注文に使われています。待合室の整理番号ごとにチェックアウトは 1 回までです。"
+
+msgid "This room does not exist on Hibira yet. Choose how fast shoppers are let in and create it."
+msgstr "この待合室はまだ Hibira にありません。入場の速さを決めて作成してください。"
+
+msgid "This sale uses a waiting room so everyone gets a fair turn. Please %s first; you will come back here when it is your turn."
+msgstr "この販売では、皆さまに公平に順番が回るよう待合室を使っています。先に%sしてください。順番が来るとここに戻ります。"
+
+msgid "Title on the waiting page"
+msgstr "待合ページのタイトル"
+
+msgid "Turn it on before the drop and off after. While it is off, nothing changes for shoppers."
+msgstr "販売前にオン、終了後にオフにします。オフの間はお客様に何も変わりません。"
+
+msgid "Unknown state."
+msgstr "不明な状態です。"
+
+msgid "Waiting"
+msgstr "待機中"
+
+msgid "Waiting room"
+msgstr "待合室"
+
+msgid "Waiting room saved on Hibira."
+msgstr "待合室を Hibira に保存しました。"
+
+msgid "Waiting room: place #%s"
+msgstr "待合室：整理番号 %s"
+
+msgid "When a drop or sale brings more shoppers than your store can serve, they wait their turn on a Hibira waiting page and are let in at the rate you choose. Their pass is checked again when they add to cart and at checkout."
+msgstr "新作販売やセールでストアが対応できる以上のお客様が来たとき、お客様は Hibira の待合ページで順番を待ち、設定した速度で入場します。カートへの追加時とチェックアウト時にもパスを再確認します。"
+
+msgid "Who waits"
+msgstr "並ぶ対象"
+
+msgid "You are not allowed to do this."
+msgstr "この操作を行う権限がありません。"
+
+msgid "join the waiting room"
+msgstr "待合室に並んで"
+
+msgid "minutes after their turn comes, to shop and check out."
+msgstr "分（順番が来てから買い物とチェックアウトに使える時間）。"
+
+msgid "ws.hibira.io unless your app lives in another cluster."
+msgstr "アプリが別のクラスターにない限り ws.hibira.io です。"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "Waiting page look"
+msgstr "待機ページの見た目"
+
+msgid "Logo"
+msgstr "ロゴ"
+
+msgid "An https address of your logo image, for example from the Media Library. Empty shows your store title only."
+msgstr "ロゴ画像の https アドレス（メディアライブラリの画像など）。空欄の場合はストアのタイトルだけを表示します。"
+
+msgid "Brand colour"
+msgstr "ブランドカラー"
+
+msgid "Used for the progress bar and buttons. Empty keeps the Hibira red."
+msgstr "進行バーとボタンに使われます。空欄の場合は Hibira のレッドのままです。"
+
+msgid "Message"
+msgstr "メッセージ"
+
+msgid "Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order."
+msgstr "任意、600 文字まで。見出しの下に表示されます。たとえば販売する商品や 1 注文あたりの上限など。"
+
+msgid "Theme"
+msgstr "テーマ"
+
+msgid "Follow the shopper's device"
+msgstr "買い物客の端末の設定に合わせる"
+
+msgid "Light"
+msgstr "ライト"
+
+msgid "Dark"
+msgstr "ダーク"
+
+msgid "Hibira credit"
+msgstr "Hibira の表記"
+
+msgid "Hide \"Powered by Hibira\" on the waiting page"
+msgstr "待機ページの「Powered by Hibira」を非表示にする"
+
+msgid "Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked."
+msgstr "有料の Waiting Room プランが必要です。無料プランでこれをオンにすると、ルームを保存できません。"
+

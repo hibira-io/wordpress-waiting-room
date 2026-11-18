@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Any product in these categories"
+msgstr "这些分类中的任何商品"
+
+msgid "App ID"
+msgstr "App ID"
+
+msgid "Categories"
+msgstr "分类"
+
+msgid "Checkout only"
+msgstr "仅结账"
+
+msgid "Close (sold out)"
+msgstr "关闭（售罄）"
+
+msgid "Closed"
+msgstr "已关闭"
+
+msgid "Closed: no new places (sold out). Passes already given stay valid."
+msgstr "已关闭：不再发新号码（售罄）。已发出的通行证在到期前仍然有效。"
+
+msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
+msgstr "在 %s 创建免费应用，复制 App ID、Key 和 Secret。通行证用 Secret 签名，所以只有你的商店能验证。"
+
+msgid "Create the waiting room"
+msgstr "创建等候室"
+
+msgid "Each place in line can check out once"
+msgstr "每个排队号码只能结账一次"
+
+msgid "Enter how many shoppers to let in."
+msgstr "请输入要放行的人数。"
+
+msgid "Hibira answered %1$d: %2$s"
+msgstr "Hibira 返回 %1$d：%2$s"
+
+msgid "Hibira app"
+msgstr "Hibira 应用"
+
+msgid "Host"
+msgstr "主机"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "Let %s more shopper in."
+msgid_plural "Let %s more shoppers in."
+msgstr[0] "已多放行 %s 位顾客。"
+
+msgid "Let in"
+msgstr "放行"
+
+msgid "Let in now"
+msgstr "立即放行"
+
+msgid "Let in per minute"
+msgstr "每分钟放行"
+
+msgid "Letters, digits, - and _. Use a new name for each drop to start a fresh line."
+msgstr "英文字母、数字、- 和 _。每次开售换一个新名称，就会从新的队伍开始。"
+
+msgid "Line starts moving at"
+msgstr "队伍开始前进时间"
+
+msgid "Only the products and categories below (their pages, add to cart and checkout)"
+msgstr "仅下方的商品和分类（商品页、加入购物车和结账）"
+
+msgid "Open"
+msgstr "开放"
+
+msgid "Open: the line moves at your rate."
+msgstr "开放：队伍按你设定的速度前进。"
+
+msgid "Optional, in the site's time zone. Shoppers who arrive earlier keep their place in order of arrival."
+msgstr "选填，使用网站时区。提前到达的顾客按到达顺序保留位置。"
+
+msgid "Or define HIBIRA_APP_SECRET in wp-config.php to keep it out of the database."
+msgstr "也可以在 wp-config.php 中定义 HIBIRA_APP_SECRET，不存入数据库。"
+
+msgid "Pages"
+msgstr "页面"
+
+msgid "Pass valid for"
+msgstr "通行证有效时间"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Paused: shoppers keep their place, nobody is let in."
+msgstr "已暂停：顾客保留位置，但不放行任何人。"
+
+msgid "Per minute"
+msgstr "每分钟"
+
+msgid "Places given"
+msgstr "已发号码"
+
+msgid "Preview the waiting page"
+msgstr "预览等候页"
+
+msgid "Products"
+msgstr "商品"
+
+msgid "Room \"%s\""
+msgstr "等候室“%s”"
+
+msgid "Room name"
+msgstr "等候室名称"
+
+msgid "Roughly how many shoppers your checkout handles per minute."
+msgstr "大约是你的结账每分钟能处理的顾客数。"
+
+msgid "Rules"
+msgstr "规则"
+
+msgid "Save room"
+msgstr "保存等候室"
+
+msgid "Saved. Leave empty to keep it."
+msgstr "已保存。留空即保留原值。"
+
+msgid "Search engines can still read product pages (they cannot buy)"
+msgstr "搜索引擎仍可读取商品页（但无法购买）"
+
+msgid "Search for a product…"
+msgstr "搜索商品…"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid "Send shoppers through the waiting room"
+msgstr "让顾客先进等候室排队"
+
+msgid "Set the App ID, Key and Secret first."
+msgstr "请先设置 App ID、Key 和 Secret。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Shop managers skip the line"
+msgstr "商店管理员无需排队"
+
+msgid "The line starts moving at %s."
+msgstr "队伍将于 %s 开始前进。"
+
+msgid "The whole shop: shop, product, cart and checkout pages"
+msgstr "整个商店：商店、商品、购物车和结账页"
+
+msgid "This place in line has already been used for an order. Each place in the waiting room can check out once."
+msgstr "这个排队号码已经下过订单了。等候室的每个号码只能结账一次。"
+
+msgid "This room does not exist on Hibira yet. Choose how fast shoppers are let in and create it."
+msgstr "这个等候室还没有在 Hibira 上创建。设置放行速度后创建它。"
+
+msgid "This sale uses a waiting room so everyone gets a fair turn. Please %s first; you will come back here when it is your turn."
+msgstr "本次开售使用等候室，让每个人都有公平的机会。请先%s，轮到你时会自动回到这里。"
+
+msgid "Title on the waiting page"
+msgstr "等候页标题"
+
+msgid "Turn it on before the drop and off after. While it is off, nothing changes for shoppers."
+msgstr "开售前开启、结束后关闭。关闭时顾客不受任何影响。"
+
+msgid "Unknown state."
+msgstr "未知状态。"
+
+msgid "Waiting"
+msgstr "等候中"
+
+msgid "Waiting room"
+msgstr "等候室"
+
+msgid "Waiting room saved on Hibira."
+msgstr "等候室已保存到 Hibira。"
+
+msgid "Waiting room: place #%s"
+msgstr "等候室：第 %s 号"
+
+msgid "When a drop or sale brings more shoppers than your store can serve, they wait their turn on a Hibira waiting page and are let in at the rate you choose. Their pass is checked again when they add to cart and at checkout."
+msgstr "开售或促销涌入的顾客超过商店承载能力时，顾客会在 Hibira 等候页排队，按你设定的速度分批放行。加入购物车和结账时会再次验证通行证。"
+
+msgid "Who waits"
+msgstr "谁要排队"
+
+msgid "You are not allowed to do this."
+msgstr "你没有权限执行此操作。"
+
+msgid "join the waiting room"
+msgstr "进入等候室排队"
+
+msgid "minutes after their turn comes, to shop and check out."
+msgstr "分钟（轮到之后用于购物和结账的时间）。"
+
+msgid "ws.hibira.io unless your app lives in another cluster."
+msgstr "除非你的应用在其他集群，否则使用 ws.hibira.io。"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira 排队室"
+
+msgid "Waiting page look"
+msgstr "排队页面外观"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "An https address of your logo image, for example from the Media Library. Empty shows your store title only."
+msgstr "Logo 图片的 https 地址，例如媒体库中的图片。留空则只显示商店标题。"
+
+msgid "Brand colour"
+msgstr "品牌色"
+
+msgid "Used for the progress bar and buttons. Empty keeps the Hibira red."
+msgstr "用于进度条和按钮。留空则保留 Hibira 红色。"
+
+msgid "Message"
+msgstr "说明文字"
+
+msgid "Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order."
+msgstr "可选，最多 600 字，显示在标题下方。例如开卖的商品和每单限购数量。"
+
+msgid "Theme"
+msgstr "主题"
+
+msgid "Follow the shopper's device"
+msgstr "跟随顾客的设备"
+
+msgid "Light"
+msgstr "浅色"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "Hibira credit"
+msgstr "Hibira 标识"
+
+msgid "Hide \"Powered by Hibira\" on the waiting page"
+msgstr "在排队页面隐藏“Powered by Hibira”"
+
+msgid "Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked."
+msgstr "需要付费的排队室方案。免费方案勾选此项时无法保存。"
+
