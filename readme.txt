@@ -4,7 +4,7 @@ Tags: woocommerce, waiting room, queue, flash sale, product drop
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ The plugin adds almost nothing to your pages: the waiting happens on Hibira, so 
 This plugin uses Hibira (https://hibira.io), a realtime service, to run the waiting room.
 
 * Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser.
-* From WooCommerce > Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime and your store address) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent.
+* From WooCommerce > Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent.
 * Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira.
 
 Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy
@@ -68,7 +68,16 @@ They go through the waiting room the next time they open a protected page or pla
 6. The order shows the shopper's place in line.
 7. The waiting page with your own logo, colour and message.
 
+== Upgrade Notice ==
+
+= 0.1.1 =
+Adds logo, colour, message and theme settings for the waiting page.
+
 == Changelog ==
+
+= 0.1.1 =
+* Waiting page look in WooCommerce > Waiting room: your logo, brand colour, message, light or dark theme, and hiding "Powered by Hibira" on paid waiting room plans.
+* The settings page shows a small Hibira header.
 
 = 0.1.0 =
 * First release: waiting room for products, categories, checkout or the whole shop; pass checked at add to cart and checkout (classic and block); one order per place in line; room controls and live counters in WooCommerce.

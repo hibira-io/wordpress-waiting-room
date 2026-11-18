@@ -3,7 +3,7 @@
  * Plugin Name:          Hibira Waiting Room
  * Plugin URI:           https://hibira.io/guides/woocommerce
  * Description:          A fair virtual queue for product drops and flash sales. Shoppers wait their turn on a Hibira waiting room, come back with a signed pass, and the pass is checked again at checkout.
- * Version:              0.1.0
+ * Version:              0.1.1
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'HIBIRA_WR_VERSION', '0.1.0' );
+define( 'HIBIRA_WR_VERSION', '0.1.1' );
 define( 'HIBIRA_WR_FILE', __FILE__ );
 define( 'HIBIRA_WR_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HIBIRA_WR_URL', plugin_dir_url( __FILE__ ) );
