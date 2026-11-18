@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+
+msgid "Any product in these categories"
+msgstr "สินค้าใดก็ได้ในหมวดหมู่เหล่านี้"
+
+msgid "App ID"
+msgstr "App ID"
+
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+msgid "Checkout only"
+msgstr "เฉพาะหน้าชำระเงิน"
+
+msgid "Close (sold out)"
+msgstr "ปิด (ขายหมด)"
+
+msgid "Closed"
+msgstr "ปิดแล้ว"
+
+msgid "Closed: no new places (sold out). Passes already given stay valid."
+msgstr "ปิดแล้ว: ไม่ออกคิวใหม่ (ขายหมด) บัตรผ่านที่ออกไปแล้วยังใช้ได้จนหมดอายุ"
+
+msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
+msgstr "สร้างแอปฟรีที่ %s แล้วคัดลอก App ID, Key และ Secret บัตรผ่านเซ็นด้วย Secret จึงมีเพียงร้านของคุณที่ตรวจสอบได้"
+
+msgid "Create the waiting room"
+msgstr "สร้างห้องรอคิว"
+
+msgid "Each place in line can check out once"
+msgstr "แต่ละคิวชำระเงินได้ครั้งเดียว"
+
+msgid "Enter how many shoppers to let in."
+msgstr "ระบุจำนวนลูกค้าที่จะให้เข้า"
+
+msgid "Hibira answered %1$d: %2$s"
+msgstr "Hibira ตอบกลับ %1$d: %2$s"
+
+msgid "Hibira app"
+msgstr "แอป Hibira"
+
+msgid "Host"
+msgstr "โฮสต์"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "Let %s more shopper in."
+msgid_plural "Let %s more shoppers in."
+msgstr[0] "ให้ลูกค้าเข้าเพิ่มอีก %s คนแล้ว"
+
+msgid "Let in"
+msgstr "ให้เข้า"
+
+msgid "Let in now"
+msgstr "ให้เข้าทันที"
+
+msgid "Let in per minute"
+msgstr "ให้เข้าต่อนาที"
+
+msgid "Letters, digits, - and _. Use a new name for each drop to start a fresh line."
+msgstr "ตัวอักษร ตัวเลข - และ _ ใช้ชื่อใหม่ทุกครั้งที่เปิดขายเพื่อเริ่มคิวใหม่"
+
+msgid "Line starts moving at"
+msgstr "คิวเริ่มเดินเวลา"
+
+msgid "Only the products and categories below (their pages, add to cart and checkout)"
+msgstr "เฉพาะสินค้าและหมวดหมู่ด้านล่าง (หน้าสินค้า การเพิ่มลงตะกร้า และการชำระเงิน)"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Open: the line moves at your rate."
+msgstr "เปิด: คิวเดินตามอัตราที่คุณตั้ง"
+
+msgid "Optional, in the site's time zone. Shoppers who arrive earlier keep their place in order of arrival."
+msgstr "ไม่บังคับ ใช้เขตเวลาของเว็บไซต์ ลูกค้าที่มาก่อนจะได้คิวตามลำดับที่มาถึง"
+
+msgid "Or define HIBIRA_APP_SECRET in wp-config.php to keep it out of the database."
+msgstr "หรือกำหนด HIBIRA_APP_SECRET ใน wp-config.php เพื่อไม่เก็บไว้ในฐานข้อมูล"
+
+msgid "Pages"
+msgstr "หน้า"
+
+msgid "Pass valid for"
+msgstr "บัตรผ่านใช้ได้"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "Paused"
+msgstr "หยุดชั่วคราว"
+
+msgid "Paused: shoppers keep their place, nobody is let in."
+msgstr "หยุดชั่วคราว: ลูกค้ายังได้คิวเดิม แต่ยังไม่มีใครได้เข้า"
+
+msgid "Per minute"
+msgstr "ต่อนาที"
+
+msgid "Places given"
+msgstr "คิวที่ออกแล้ว"
+
+msgid "Preview the waiting page"
+msgstr "ดูตัวอย่างหน้ารอคิว"
+
+msgid "Products"
+msgstr "สินค้า"
+
+msgid "Room \"%s\""
+msgstr "ห้อง \"%s\""
+
+msgid "Room name"
+msgstr "ชื่อห้อง"
+
+msgid "Roughly how many shoppers your checkout handles per minute."
+msgstr "ประมาณจำนวนลูกค้าที่ระบบชำระเงินรับได้ต่อนาที"
+
+msgid "Rules"
+msgstr "กฎ"
+
+msgid "Save room"
+msgstr "บันทึกห้อง"
+
+msgid "Saved. Leave empty to keep it."
+msgstr "บันทึกแล้ว เว้นว่างไว้เพื่อใช้ค่าเดิม"
+
+msgid "Search engines can still read product pages (they cannot buy)"
+msgstr "เครื่องมือค้นหายังอ่านหน้าสินค้าได้ (ซื้อไม่ได้)"
+
+msgid "Search for a product…"
+msgstr "ค้นหาสินค้า…"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid "Send shoppers through the waiting room"
+msgstr "ให้ลูกค้าเข้าห้องรอคิวก่อน"
+
+msgid "Set the App ID, Key and Secret first."
+msgstr "กรุณาตั้งค่า App ID, Key และ Secret ก่อน"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Shop managers skip the line"
+msgstr "ผู้จัดการร้านไม่ต้องรอคิว"
+
+msgid "The line starts moving at %s."
+msgstr "คิวจะเริ่มเดินเวลา %s"
+
+msgid "The whole shop: shop, product, cart and checkout pages"
+msgstr "ทั้งร้าน: หน้าร้าน สินค้า ตะกร้า และชำระเงิน"
+
+msgid "This place in line has already been used for an order. Each place in the waiting room can check out once."
+msgstr "คิวนี้ถูกใช้สั่งซื้อไปแล้ว แต่ละคิวในห้องรอคิวชำระเงินได้ครั้งเดียว"
+
+msgid "This room does not exist on Hibira yet. Choose how fast shoppers are let in and create it."
+msgstr "ห้องนี้ยังไม่มีใน Hibira เลือกความเร็วในการให้ลูกค้าเข้าแล้วสร้างห้อง"
+
+msgid "This sale uses a waiting room so everyone gets a fair turn. Please %s first; you will come back here when it is your turn."
+msgstr "การขายนี้ใช้ห้องรอคิวเพื่อให้ทุกคนได้สิทธิ์อย่างยุติธรรม กรุณา%sก่อน เมื่อถึงคิวคุณจะกลับมาที่นี่"
+
+msgid "Title on the waiting page"
+msgstr "หัวข้อบนหน้ารอคิว"
+
+msgid "Turn it on before the drop and off after. While it is off, nothing changes for shoppers."
+msgstr "เปิดก่อนเริ่มขายและปิดเมื่อจบ ขณะปิดไว้ลูกค้าจะไม่เห็นความเปลี่ยนแปลงใด"
+
+msgid "Unknown state."
+msgstr "สถานะไม่ถูกต้อง"
+
+msgid "Waiting"
+msgstr "กำลังรอ"
+
+msgid "Waiting room"
+msgstr "ห้องรอคิว"
+
+msgid "Waiting room saved on Hibira."
+msgstr "บันทึกห้องรอคิวใน Hibira แล้ว"
+
+msgid "Waiting room: place #%s"
+msgstr "ห้องรอคิว: คิวที่ %s"
+
+msgid "When a drop or sale brings more shoppers than your store can serve, they wait their turn on a Hibira waiting page and are let in at the rate you choose. Their pass is checked again when they add to cart and at checkout."
+msgstr "เมื่อการเปิดขายหรือเซลดึงลูกค้ามามากกว่าที่ร้านรองรับได้ ลูกค้าจะรอคิวบนหน้ารอคิวของ Hibira และได้เข้าตามอัตราที่คุณเลือก บัตรผ่านจะถูกตรวจอีกครั้งตอนเพิ่มลงตะกร้าและตอนชำระเงิน"
+
+msgid "Who waits"
+msgstr "ใครต้องรอคิว"
+
+msgid "You are not allowed to do this."
+msgstr "คุณไม่มีสิทธิ์ทำรายการนี้"
+
+msgid "join the waiting room"
+msgstr "เข้าห้องรอคิว"
+
+msgid "minutes after their turn comes, to shop and check out."
+msgstr "นาที หลังถึงคิว สำหรับเลือกซื้อและชำระเงิน"
+
+msgid "ws.hibira.io unless your app lives in another cluster."
+msgstr "ใช้ ws.hibira.io เว้นแต่แอปของคุณอยู่ในคลัสเตอร์อื่น"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "Waiting page look"
+msgstr "รูปลักษณ์หน้ารอคิว"
+
+msgid "Logo"
+msgstr "โลโก้"
+
+msgid "An https address of your logo image, for example from the Media Library. Empty shows your store title only."
+msgstr "ที่อยู่ https ของรูปโลโก้ เช่น จากคลังสื่อ เว้นว่างไว้เพื่อแสดงเฉพาะชื่อร้าน"
+
+msgid "Brand colour"
+msgstr "สีแบรนด์"
+
+msgid "Used for the progress bar and buttons. Empty keeps the Hibira red."
+msgstr "ใช้กับแถบความคืบหน้าและปุ่ม เว้นว่างไว้เพื่อใช้สีแดงของ Hibira"
+
+msgid "Message"
+msgstr "ข้อความ"
+
+msgid "Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order."
+msgstr "ไม่บังคับ ไม่เกิน 600 ตัวอักษร แสดงใต้หัวข้อ เช่น สินค้าที่ขายและจำนวนจำกัดต่อคำสั่งซื้อ"
+
+msgid "Theme"
+msgstr "ธีม"
+
+msgid "Follow the shopper's device"
+msgstr "ตามการตั้งค่าอุปกรณ์ของผู้ซื้อ"
+
+msgid "Light"
+msgstr "สว่าง"
+
+msgid "Dark"
+msgstr "มืด"
+
+msgid "Hibira credit"
+msgstr "เครดิต Hibira"
+
+msgid "Hide \"Powered by Hibira\" on the waiting page"
+msgstr "ซ่อน \"Powered by Hibira\" บนหน้ารอคิว"
+
+msgid "Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked."
+msgstr "ต้องใช้แพ็กเกจห้องรอคิวแบบชำระเงิน ในแพ็กเกจฟรีจะบันทึกห้องไม่ได้หากเลือกตัวเลือกนี้"
+

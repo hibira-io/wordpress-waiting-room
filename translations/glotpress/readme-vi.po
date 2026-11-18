@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "A fair queue for WooCommerce drops and flash sales: shoppers wait their turn, then a signed pass is checked at add to cart and checkout."
+msgstr "Hàng chờ công bằng cho các đợt mở bán và flash sale trên WooCommerce: khách chờ đến lượt, rồi vé có chữ ký được kiểm tra khi thêm vào giỏ và khi thanh toán."
+
+msgid "When a drop, a limited release or a flash sale brings more shoppers than your store can serve, checkout slows down for everyone and the fastest bots win. Hibira Waiting Room puts a fair line in front of it."
+msgstr "Khi một đợt mở bán, hàng giới hạn hay flash sale kéo đến nhiều khách hơn cửa hàng có thể phục vụ, thanh toán chậm lại với mọi người và bot nhanh nhất sẽ thắng. Hibira Waiting Room đặt một hàng chờ công bằng phía trước."
+
+msgid "Shoppers who open a protected page without a pass go to a hosted waiting page. They see their place in line, the number of people ahead and an estimated wait, updated live. Refreshing keeps their place."
+msgstr "Khách mở trang được bảo vệ mà không có vé sẽ được chuyển đến trang chờ được lưu trữ sẵn. Họ thấy số thứ tự, số người phía trước và thời gian chờ ước tính, cập nhật trực tiếp. Tải lại trang vẫn giữ chỗ."
+
+msgid "You choose how many shoppers are let in per minute. When it is their turn they come back to your store with a pass signed with your app's secret, which the plugin checks on your server."
+msgstr "Bạn chọn số khách được vào mỗi phút. Khi đến lượt, khách quay lại cửa hàng với vé được ký bằng Secret của ứng dụng, và plugin kiểm tra vé trên máy chủ của bạn."
+
+msgid "The pass is checked again when they add a protected product to the cart and when they place the order, in the classic checkout and the checkout block. Each place in line can check out once."
+msgstr "Vé được kiểm tra lại khi khách thêm sản phẩm được bảo vệ vào giỏ và khi đặt hàng, ở cả trang thanh toán cổ điển và khối thanh toán. Mỗi số thứ tự chỉ thanh toán được một lần."
+
+msgid "Protect only some products and categories, checkout only, or the whole shop."
+msgstr "Chỉ bảo vệ một số sản phẩm và danh mục, chỉ trang thanh toán, hoặc toàn bộ cửa hàng."
+
+msgid "Open, pause or close the room (sold out), set a start time and let more shoppers in by hand from WooCommerce &gt; Waiting room. Live counters show how many are waiting."
+msgstr "Mở, tạm dừng hoặc đóng phòng (hết hàng), đặt giờ bắt đầu và cho thêm khách vào thủ công từ WooCommerce &gt; Phòng chờ. Bộ đếm trực tiếp cho thấy bao nhiêu người đang chờ."
+
+msgid "The waiting page speaks English, Traditional and Simplified Chinese, Japanese, Korean, Thai and Vietnamese, following your site language."
+msgstr "Trang chờ có tiếng Anh, tiếng Trung phồn thể và giản thể, tiếng Nhật, tiếng Hàn, tiếng Thái và tiếng Việt, theo ngôn ngữ của trang web."
+
+msgid "Shop managers can skip the line, and search engines can still read protected product pages (they cannot buy)."
+msgstr "Quản lý cửa hàng không phải xếp hàng, và công cụ tìm kiếm vẫn đọc được các trang sản phẩm được bảo vệ (nhưng không mua được)."
+
+msgid "The plugin adds almost nothing to your pages: the waiting happens on Hibira, so your server only sees shoppers whose turn has come."
+msgstr "Plugin hầu như không thêm gì vào trang của bạn: việc chờ diễn ra trên Hibira, nên máy chủ của bạn chỉ thấy những khách đã đến lượt."
+
+msgid "This plugin uses Hibira (https://hibira.io), a realtime service, to run the waiting room."
+msgstr "Plugin này dùng Hibira (https://hibira.io), một dịch vụ thời gian thực, để vận hành phòng chờ."
+
+msgid "Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser."
+msgstr "Khách không có vé được chuyển hướng đến trang chờ trên máy chủ của ứng dụng Hibira (mặc định ws.hibira.io). Trong lượt truy cập, Hibira nhận địa chỉ họ muốn mở (để đưa họ quay lại), địa chỉ IP và thông tin trình duyệt, và lưu số thứ tự trong trình duyệt của khách."
+
+msgid "From WooCommerce &gt; Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent."
+msgstr "Từ WooCommerce &gt; Phòng chờ, máy chủ của bạn gửi cài đặt của phòng (tiêu đề, tốc độ cho vào, giờ bắt đầu, thời hạn vé, địa chỉ cửa hàng và giao diện trang chờ: địa chỉ logo, màu, lời nhắn và giao diện sáng/tối) đến HTTP API của Hibira và đọc bộ đếm của phòng. Không gửi dữ liệu khách hàng hay đơn hàng."
+
+msgid "Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira."
+msgstr "Vé được kiểm tra trên máy chủ của bạn bằng Secret của ứng dụng; việc kiểm tra vé không gửi gì đến Hibira."
+
+msgid "Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy"
+msgstr "Điều khoản: https://hibira.io/legal/terms — Chính sách quyền riêng tư: https://hibira.io/legal/privacy"
+
+msgid "Install and activate the plugin. WooCommerce is required."
+msgstr "Cài đặt và kích hoạt plugin. Cần có WooCommerce."
+
+msgid "Create an app at https://hibira.io. The Free plan works."
+msgstr "Tạo ứng dụng tại https://hibira.io. Gói Miễn phí là đủ."
+
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
+msgstr "Vào WooCommerce &gt; Phòng chờ, nhập App ID, Key và Secret, chọn những trang cần vé rồi lưu."
+
+msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
+msgstr "Chọn số khách được vào mỗi phút và nhấn Tạo phòng chờ."
+
+msgid "Before the sale, tick Send shoppers through the waiting room and save. Untick it afterwards."
+msgstr "Trước đợt bán, đánh dấu Cho khách vào phòng chờ trước rồi lưu. Bỏ đánh dấu khi xong."
+
+msgid "You can also define <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> and <code>HIBIRA_APP_SECRET</code> in wp-config.php."
+msgstr "Bạn cũng có thể định nghĩa <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> và <code>HIBIRA_APP_SECRET</code> trong wp-config.php."
+
+msgid "Does it work with page caching?"
+msgstr "Có dùng được với bộ nhớ đệm trang không?"
+
+msgid "Protected pages are sent with no-cache headers and <code>DONOTCACHEPAGE</code>, which caching plugins respect. If a CDN or host cache serves product pages without asking WordPress, exclude the protected product pages from it, or protect checkout only (checkout is never cached)."
+msgstr "Các trang được bảo vệ được gửi kèm header no-cache và <code>DONOTCACHEPAGE</code>, và các plugin bộ nhớ đệm tuân theo điều này. Nếu CDN hoặc bộ nhớ đệm của nhà cung cấp hosting trả trang sản phẩm mà không qua WordPress, hãy loại các trang sản phẩm được bảo vệ khỏi bộ nhớ đệm, hoặc chỉ bảo vệ trang thanh toán (trang thanh toán không bao giờ được lưu đệm)."
+
+msgid "Can someone share a pass?"
+msgstr "Có thể chia sẻ vé cho người khác không?"
+
+msgid "A pass can be copied to another browser while it is valid, so the plugin records the place in line on the order and refuses a second paid order with the same place."
+msgstr "Vé có thể được sao chép sang trình duyệt khác khi còn hiệu lực, nên plugin ghi số thứ tự vào đơn hàng và từ chối đơn hàng đã thanh toán thứ hai với cùng số đó."
+
+msgid "What happens to shoppers already in the cart when I turn it on?"
+msgstr "Khách đã có hàng trong giỏ thì sao khi tôi bật tính năng này?"
+
+msgid "They go through the waiting room the next time they open a protected page or place an order."
+msgstr "Họ sẽ đi qua phòng chờ vào lần tiếp theo mở trang được bảo vệ hoặc đặt hàng."
+
+msgid "Shoppers without a pass wait on the hosted waiting page and see their place in line move live."
+msgstr "Khách không có vé chờ trên trang chờ được lưu trữ sẵn và thấy số thứ tự của mình tiến lên trực tiếp."
+
+msgid "WooCommerce &gt; Waiting room: live counters, open, pause, close and let shoppers in."
+msgstr "WooCommerce &gt; Phòng chờ: bộ đếm trực tiếp, mở, tạm dừng, đóng và cho khách vào."
+
+msgid "The waiting page follows the site language (7 languages) and the visitor's dark mode."
+msgstr "Trang chờ theo ngôn ngữ của trang web (7 ngôn ngữ) và chế độ tối của khách."
+
+msgid "A place in line that already bought is refused at checkout (checkout block shown)."
+msgstr "Số thứ tự đã mua hàng bị từ chối khi thanh toán (khối thanh toán)."
+
+msgid "Adding a waiting room product without a pass shows a link to join the line."
+msgstr "Thêm sản phẩm có phòng chờ vào giỏ mà không có vé sẽ hiện liên kết để xếp hàng."
+
+msgid "The order shows the shopper's place in line."
+msgstr "Đơn hàng hiển thị số thứ tự của khách."
+
+msgid "The waiting page with your own logo, colour and message."
+msgstr "Trang chờ với logo, màu và lời nhắn của riêng bạn."
+
+msgid "External services"
+msgstr "Dịch vụ bên ngoài"
+
+msgid "First release: waiting room for products, categories, checkout or the whole shop; pass checked at add to cart and checkout (classic and block); one order per place in line; room controls and live counters in WooCommerce."
+msgstr "Bản phát hành đầu tiên: phòng chờ cho sản phẩm, danh mục, trang thanh toán hoặc toàn bộ cửa hàng; kiểm tra vé khi thêm vào giỏ và khi thanh toán (cổ điển và khối); một đơn hàng cho mỗi số thứ tự; điều khiển phòng và bộ đếm trực tiếp trong WooCommerce."
+
+msgid "The settings page shows a small Hibira header."
+msgstr "Trang cài đặt hiển thị một tiêu đề Hibira nhỏ."
+
+msgid "Waiting page look in WooCommerce &gt; Waiting room: your logo, brand colour, message, light or dark theme, and hiding \"Powered by Hibira\" on paid waiting room plans."
+msgstr "Giao diện trang chờ trong WooCommerce &gt; Phòng chờ: logo, màu thương hiệu, lời nhắn, giao diện sáng hoặc tối, và ẩn \"Powered by Hibira\" trên các gói phòng chờ trả phí."
+

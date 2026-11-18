@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "A fair queue for WooCommerce drops and flash sales: shoppers wait their turn, then a signed pass is checked at add to cart and checkout."
+msgstr "WooCommerce 신제품 출시와 플래시 세일을 위한 공정한 대기열: 고객은 순서를 기다리고, 장바구니 추가와 결제 시 서명된 패스를 확인합니다."
+
+msgid "When a drop, a limited release or a flash sale brings more shoppers than your store can serve, checkout slows down for everyone and the fastest bots win. Hibira Waiting Room puts a fair line in front of it."
+msgstr "신제품 출시, 한정 판매, 플래시 세일로 스토어가 감당할 수 있는 것보다 많은 고객이 몰리면 모두의 결제가 느려지고 가장 빠른 봇이 이깁니다. Hibira Waiting Room은 그 앞에 공정한 줄을 세웁니다."
+
+msgid "Shoppers who open a protected page without a pass go to a hosted waiting page. They see their place in line, the number of people ahead and an estimated wait, updated live. Refreshing keeps their place."
+msgstr "패스 없이 보호된 페이지를 연 고객은 호스팅된 대기 페이지로 이동합니다. 대기 순번, 앞에 있는 인원, 예상 대기 시간이 실시간으로 표시됩니다. 새로고침해도 순서는 유지됩니다."
+
+msgid "You choose how many shoppers are let in per minute. When it is their turn they come back to your store with a pass signed with your app's secret, which the plugin checks on your server."
+msgstr "분당 입장 인원은 직접 정합니다. 차례가 되면 고객은 앱 Secret으로 서명된 패스를 가지고 스토어로 돌아오며, 플러그인이 서버에서 이를 확인합니다."
+
+msgid "The pass is checked again when they add a protected product to the cart and when they place the order, in the classic checkout and the checkout block. Each place in line can check out once."
+msgstr "보호된 상품을 장바구니에 담을 때와 주문할 때 패스를 다시 확인합니다. 클래식 결제와 결제 블록 모두 지원합니다. 대기 순번마다 결제는 한 번만 가능합니다."
+
+msgid "Protect only some products and categories, checkout only, or the whole shop."
+msgstr "일부 상품과 카테고리만, 결제만, 또는 스토어 전체를 보호할 수 있습니다."
+
+msgid "Open, pause or close the room (sold out), set a start time and let more shoppers in by hand from WooCommerce &gt; Waiting room. Live counters show how many are waiting."
+msgstr "WooCommerce &gt; 대기실에서 대기실을 열고, 일시 정지하고, 마감(품절)하고, 시작 시간을 정하고, 직접 추가 입장시킬 수 있습니다. 실시간 카운터로 대기 인원을 볼 수 있습니다."
+
+msgid "The waiting page speaks English, Traditional and Simplified Chinese, Japanese, Korean, Thai and Vietnamese, following your site language."
+msgstr "대기 페이지는 영어, 중국어 번체, 중국어 간체, 일본어, 한국어, 태국어, 베트남어를 지원하며 사이트 언어를 따릅니다."
+
+msgid "Shop managers can skip the line, and search engines can still read protected product pages (they cannot buy)."
+msgstr "상점 관리자는 줄을 서지 않고 들어갈 수 있으며, 검색 엔진도 보호된 상품 페이지를 읽을 수 있습니다(구매는 불가)."
+
+msgid "The plugin adds almost nothing to your pages: the waiting happens on Hibira, so your server only sees shoppers whose turn has come."
+msgstr "페이지에 거의 부담을 주지 않습니다. 대기는 Hibira에서 이루어지므로 서버에는 차례가 된 고객만 도착합니다."
+
+msgid "This plugin uses Hibira (https://hibira.io), a realtime service, to run the waiting room."
+msgstr "이 플러그인은 대기실 운영을 위해 실시간 서비스 Hibira(https://hibira.io)를 사용합니다."
+
+msgid "Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser."
+msgstr "패스가 없는 고객은 Hibira 앱 호스트(기본값 ws.hibira.io)의 대기 페이지로 리디렉션됩니다. Hibira는 방문의 일부로 고객이 열려던 주소(되돌려 보내기 위해), IP 주소, 브라우저 정보를 받으며, 대기 순번은 고객의 브라우저에 저장됩니다."
+
+msgid "From WooCommerce &gt; Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent."
+msgstr "WooCommerce &gt; 대기실에서 서버는 대기실 설정(제목, 입장 속도, 시작 시간, 패스 유효 시간, 스토어 주소, 대기 페이지 디자인: 로고 주소, 색상, 메시지, 테마)을 Hibira HTTP API로 보내고 대기실 카운터를 읽습니다. 고객 및 주문 데이터는 보내지 않습니다."
+
+msgid "Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira."
+msgstr "패스는 앱 Secret으로 서버에서 확인합니다. 패스 확인 시 Hibira로 보내는 것은 없습니다."
+
+msgid "Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy"
+msgstr "이용약관: https://hibira.io/legal/terms — 개인정보 처리방침: https://hibira.io/legal/privacy"
+
+msgid "Install and activate the plugin. WooCommerce is required."
+msgstr "플러그인을 설치하고 활성화합니다. WooCommerce가 필요합니다."
+
+msgid "Create an app at https://hibira.io. The Free plan works."
+msgstr "https://hibira.io에서 앱을 만듭니다. 무료 플랜으로도 됩니다."
+
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
+msgstr "WooCommerce &gt; 대기실에서 App ID, Key, Secret을 입력하고 패스가 필요한 페이지를 선택한 뒤 저장합니다."
+
+msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
+msgstr "분당 입장 인원을 정하고 '대기실 만들기'를 누릅니다."
+
+msgid "Before the sale, tick Send shoppers through the waiting room and save. Untick it afterwards."
+msgstr "판매 전에 '고객을 대기실로 보내기'를 체크하고 저장합니다. 끝나면 체크를 해제합니다."
+
+msgid "You can also define <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> and <code>HIBIRA_APP_SECRET</code> in wp-config.php."
+msgstr "<code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code>, <code>HIBIRA_APP_SECRET</code>을 wp-config.php에 정의할 수도 있습니다."
+
+msgid "Does it work with page caching?"
+msgstr "페이지 캐시와 함께 쓸 수 있나요?"
+
+msgid "Protected pages are sent with no-cache headers and <code>DONOTCACHEPAGE</code>, which caching plugins respect. If a CDN or host cache serves product pages without asking WordPress, exclude the protected product pages from it, or protect checkout only (checkout is never cached)."
+msgstr "보호된 페이지는 no-cache 헤더와 <code>DONOTCACHEPAGE</code>와 함께 전송되며 캐시 플러그인은 이를 따릅니다. CDN이나 호스트 캐시가 WordPress를 거치지 않고 상품 페이지를 제공한다면, 보호된 상품 페이지를 캐시에서 제외하거나 결제만 보호하세요(결제 페이지는 캐시되지 않습니다)."
+
+msgid "Can someone share a pass?"
+msgstr "패스를 다른 사람과 공유할 수 있나요?"
+
+msgid "A pass can be copied to another browser while it is valid, so the plugin records the place in line on the order and refuses a second paid order with the same place."
+msgstr "패스는 유효한 동안 다른 브라우저로 복사할 수 있습니다. 그래서 플러그인은 주문에 대기 순번을 기록하고 같은 순번으로 두 번째 결제 주문을 거부합니다."
+
+msgid "What happens to shoppers already in the cart when I turn it on?"
+msgstr "켤 때 이미 장바구니에 담은 고객은 어떻게 되나요?"
+
+msgid "They go through the waiting room the next time they open a protected page or place an order."
+msgstr "다음에 보호된 페이지를 열거나 주문할 때 대기실을 거칩니다."
+
+msgid "Shoppers without a pass wait on the hosted waiting page and see their place in line move live."
+msgstr "패스가 없는 고객은 호스팅된 대기 페이지에서 기다리며 순번이 줄어드는 것을 실시간으로 봅니다."
+
+msgid "WooCommerce &gt; Waiting room: live counters, open, pause, close and let shoppers in."
+msgstr "WooCommerce &gt; 대기실: 실시간 카운터, 열기, 일시 정지, 마감, 입장시키기."
+
+msgid "The waiting page follows the site language (7 languages) and the visitor's dark mode."
+msgstr "대기 페이지는 사이트 언어(7개 언어)와 방문자의 다크 모드를 따릅니다."
+
+msgid "A place in line that already bought is refused at checkout (checkout block shown)."
+msgstr "이미 구매한 대기 순번은 결제 시 거부됩니다(결제 블록 화면)."
+
+msgid "Adding a waiting room product without a pass shows a link to join the line."
+msgstr "패스 없이 대기실 상품을 담으면 줄에 서는 링크가 표시됩니다."
+
+msgid "The order shows the shopper's place in line."
+msgstr "주문에 고객의 대기 순번이 표시됩니다."
+
+msgid "The waiting page with your own logo, colour and message."
+msgstr "자체 로고, 색상, 메시지를 넣은 대기 페이지."
+
+msgid "External services"
+msgstr "외부 서비스"
+
+msgid "First release: waiting room for products, categories, checkout or the whole shop; pass checked at add to cart and checkout (classic and block); one order per place in line; room controls and live counters in WooCommerce."
+msgstr "첫 릴리스: 상품, 카테고리, 결제 또는 스토어 전체용 대기실, 장바구니 추가와 결제 시 패스 확인(클래식 및 블록), 대기 순번당 주문 1건, WooCommerce 안의 대기실 제어와 실시간 카운터."
+
+msgid "The settings page shows a small Hibira header."
+msgstr "설정 페이지에 작은 Hibira 헤더를 표시합니다."
+
+msgid "Waiting page look in WooCommerce &gt; Waiting room: your logo, brand colour, message, light or dark theme, and hiding \"Powered by Hibira\" on paid waiting room plans."
+msgstr "WooCommerce &gt; 대기실에서 대기 페이지 디자인 설정: 로고, 브랜드 색상, 메시지, 라이트/다크 테마, 유료 대기실 플랜에서 'Powered by Hibira' 숨기기."
+

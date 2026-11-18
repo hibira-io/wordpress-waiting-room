@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Any product in these categories"
+msgstr "Mọi sản phẩm trong các danh mục này"
+
+msgid "App ID"
+msgstr "App ID"
+
+msgid "Categories"
+msgstr "Danh mục"
+
+msgid "Checkout only"
+msgstr "Chỉ trang thanh toán"
+
+msgid "Close (sold out)"
+msgstr "Đóng (hết hàng)"
+
+msgid "Closed"
+msgstr "Đã đóng"
+
+msgid "Closed: no new places (sold out). Passes already given stay valid."
+msgstr "Đã đóng: không cấp số mới (hết hàng). Vé đã cấp vẫn dùng được đến khi hết hạn."
+
+msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
+msgstr "Tạo ứng dụng miễn phí tại %s rồi sao chép App ID, Key và Secret. Vé được ký bằng Secret nên chỉ cửa hàng của bạn kiểm tra được."
+
+msgid "Create the waiting room"
+msgstr "Tạo phòng chờ"
+
+msgid "Each place in line can check out once"
+msgstr "Mỗi số thứ tự chỉ thanh toán một lần"
+
+msgid "Enter how many shoppers to let in."
+msgstr "Nhập số khách cần cho vào."
+
+msgid "Hibira answered %1$d: %2$s"
+msgstr "Hibira trả lời %1$d: %2$s"
+
+msgid "Hibira app"
+msgstr "Ứng dụng Hibira"
+
+msgid "Host"
+msgstr "Máy chủ"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "Let %s more shopper in."
+msgid_plural "Let %s more shoppers in."
+msgstr[0] "Đã cho thêm %s khách vào."
+
+msgid "Let in"
+msgstr "Cho vào"
+
+msgid "Let in now"
+msgstr "Cho vào ngay"
+
+msgid "Let in per minute"
+msgstr "Số khách vào mỗi phút"
+
+msgid "Letters, digits, - and _. Use a new name for each drop to start a fresh line."
+msgstr "Chữ cái, chữ số, - và _. Dùng tên mới cho mỗi đợt mở bán để bắt đầu hàng chờ mới."
+
+msgid "Line starts moving at"
+msgstr "Hàng chờ bắt đầu lúc"
+
+msgid "Only the products and categories below (their pages, add to cart and checkout)"
+msgstr "Chỉ các sản phẩm và danh mục bên dưới (trang sản phẩm, thêm vào giỏ và thanh toán)"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Open: the line moves at your rate."
+msgstr "Mở: hàng chờ di chuyển theo tốc độ bạn đặt."
+
+msgid "Optional, in the site's time zone. Shoppers who arrive earlier keep their place in order of arrival."
+msgstr "Không bắt buộc, theo múi giờ của trang. Khách đến sớm giữ chỗ theo thứ tự đến."
+
+msgid "Or define HIBIRA_APP_SECRET in wp-config.php to keep it out of the database."
+msgstr "Hoặc khai báo HIBIRA_APP_SECRET trong wp-config.php để không lưu vào cơ sở dữ liệu."
+
+msgid "Pages"
+msgstr "Trang"
+
+msgid "Pass valid for"
+msgstr "Vé có hiệu lực trong"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Paused"
+msgstr "Đang tạm dừng"
+
+msgid "Paused: shoppers keep their place, nobody is let in."
+msgstr "Tạm dừng: khách giữ nguyên chỗ, chưa ai được vào."
+
+msgid "Per minute"
+msgstr "Mỗi phút"
+
+msgid "Places given"
+msgstr "Số đã cấp"
+
+msgid "Preview the waiting page"
+msgstr "Xem trước trang chờ"
+
+msgid "Products"
+msgstr "Sản phẩm"
+
+msgid "Room \"%s\""
+msgstr "Phòng \"%s\""
+
+msgid "Room name"
+msgstr "Tên phòng"
+
+msgid "Roughly how many shoppers your checkout handles per minute."
+msgstr "Khoảng số khách mà trang thanh toán xử lý được mỗi phút."
+
+msgid "Rules"
+msgstr "Quy tắc"
+
+msgid "Save room"
+msgstr "Lưu phòng"
+
+msgid "Saved. Leave empty to keep it."
+msgstr "Đã lưu. Để trống để giữ nguyên."
+
+msgid "Search engines can still read product pages (they cannot buy)"
+msgstr "Công cụ tìm kiếm vẫn đọc được trang sản phẩm (không mua được)"
+
+msgid "Search for a product…"
+msgstr "Tìm sản phẩm…"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid "Send shoppers through the waiting room"
+msgstr "Cho khách vào phòng chờ trước"
+
+msgid "Set the App ID, Key and Secret first."
+msgstr "Hãy đặt App ID, Key và Secret trước."
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Shop managers skip the line"
+msgstr "Quản lý cửa hàng không phải xếp hàng"
+
+msgid "The line starts moving at %s."
+msgstr "Hàng chờ bắt đầu di chuyển lúc %s."
+
+msgid "The whole shop: shop, product, cart and checkout pages"
+msgstr "Toàn bộ cửa hàng: trang cửa hàng, sản phẩm, giỏ hàng và thanh toán"
+
+msgid "This place in line has already been used for an order. Each place in the waiting room can check out once."
+msgstr "Số thứ tự này đã được dùng cho một đơn hàng. Mỗi số trong phòng chờ chỉ thanh toán một lần."
+
+msgid "This room does not exist on Hibira yet. Choose how fast shoppers are let in and create it."
+msgstr "Phòng này chưa có trên Hibira. Chọn tốc độ cho khách vào rồi tạo phòng."
+
+msgid "This sale uses a waiting room so everyone gets a fair turn. Please %s first; you will come back here when it is your turn."
+msgstr "Đợt bán này dùng phòng chờ để ai cũng có lượt công bằng. Vui lòng %s trước; đến lượt bạn sẽ được đưa trở lại đây."
+
+msgid "Title on the waiting page"
+msgstr "Tiêu đề trang chờ"
+
+msgid "Turn it on before the drop and off after. While it is off, nothing changes for shoppers."
+msgstr "Bật trước khi mở bán và tắt sau đó. Khi tắt, khách không thấy gì thay đổi."
+
+msgid "Unknown state."
+msgstr "Trạng thái không hợp lệ."
+
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgid "Waiting room"
+msgstr "Phòng chờ"
+
+msgid "Waiting room saved on Hibira."
+msgstr "Đã lưu phòng chờ trên Hibira."
+
+msgid "Waiting room: place #%s"
+msgstr "Phòng chờ: số %s"
+
+msgid "When a drop or sale brings more shoppers than your store can serve, they wait their turn on a Hibira waiting page and are let in at the rate you choose. Their pass is checked again when they add to cart and at checkout."
+msgstr "Khi đợt mở bán hay khuyến mãi kéo đến nhiều khách hơn cửa hàng phục vụ được, khách sẽ chờ lượt trên trang chờ của Hibira và được vào theo tốc độ bạn chọn. Vé được kiểm tra lại khi thêm vào giỏ và khi thanh toán."
+
+msgid "Who waits"
+msgstr "Ai phải chờ"
+
+msgid "You are not allowed to do this."
+msgstr "Bạn không có quyền làm việc này."
+
+msgid "join the waiting room"
+msgstr "vào phòng chờ"
+
+msgid "minutes after their turn comes, to shop and check out."
+msgstr "phút sau khi đến lượt, để mua sắm và thanh toán."
+
+msgid "ws.hibira.io unless your app lives in another cluster."
+msgstr "ws.hibira.io, trừ khi ứng dụng của bạn ở cụm khác."
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "Waiting page look"
+msgstr "Giao diện trang chờ"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "An https address of your logo image, for example from the Media Library. Empty shows your store title only."
+msgstr "Địa chỉ https của ảnh logo, ví dụ từ Thư viện Media. Để trống thì chỉ hiển thị tên cửa hàng."
+
+msgid "Brand colour"
+msgstr "Màu thương hiệu"
+
+msgid "Used for the progress bar and buttons. Empty keeps the Hibira red."
+msgstr "Dùng cho thanh tiến trình và nút. Để trống thì giữ màu đỏ của Hibira."
+
+msgid "Message"
+msgstr "Lời nhắn"
+
+msgid "Optional, up to 600 characters, shown under the heading. For example what is on sale and the limit per order."
+msgstr "Không bắt buộc, tối đa 600 ký tự, hiển thị dưới tiêu đề. Ví dụ: sản phẩm mở bán và giới hạn mỗi đơn."
+
+msgid "Theme"
+msgstr "Giao diện sáng/tối"
+
+msgid "Follow the shopper's device"
+msgstr "Theo thiết bị của khách"
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Dark"
+msgstr "Tối"
+
+msgid "Hibira credit"
+msgstr "Ghi nhận Hibira"
+
+msgid "Hide \"Powered by Hibira\" on the waiting page"
+msgstr "Ẩn \"Powered by Hibira\" trên trang chờ"
+
+msgid "Needs a paid waiting room plan. On the free plan Hibira refuses to save the room with this ticked."
+msgstr "Cần gói phòng chờ trả phí. Ở gói miễn phí, Hibira sẽ không lưu phòng khi ô này được chọn."
+

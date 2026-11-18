@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hibira Waiting Room"
+msgstr "Hibira Waiting Room"
+
+msgid "A fair queue for WooCommerce drops and flash sales: shoppers wait their turn, then a signed pass is checked at add to cart and checkout."
+msgstr "คิวที่ยุติธรรมสำหรับการเปิดขายสินค้าใหม่และแฟลชเซลบน WooCommerce: ลูกค้ารอตามลำดับ แล้วระบบตรวจบัตรผ่านที่มีลายเซ็นตอนเพิ่มลงตะกร้าและตอนชำระเงิน"
+
+msgid "When a drop, a limited release or a flash sale brings more shoppers than your store can serve, checkout slows down for everyone and the fastest bots win. Hibira Waiting Room puts a fair line in front of it."
+msgstr "เมื่อการเปิดขายสินค้าใหม่ สินค้าจำนวนจำกัด หรือแฟลชเซลดึงลูกค้ามามากกว่าที่ร้านรองรับได้ การชำระเงินจะช้าลงสำหรับทุกคนและบอทที่เร็วที่สุดจะได้ไป Hibira Waiting Room สร้างคิวที่ยุติธรรมไว้ด้านหน้า"
+
+msgid "Shoppers who open a protected page without a pass go to a hosted waiting page. They see their place in line, the number of people ahead and an estimated wait, updated live. Refreshing keeps their place."
+msgstr "ลูกค้าที่เปิดหน้าที่ป้องกันไว้โดยไม่มีบัตรผ่านจะไปที่หน้ารอคิวที่โฮสต์ไว้ เห็นลำดับคิว จำนวนคนข้างหน้า และเวลารอโดยประมาณแบบเรียลไทม์ รีเฟรชหน้าแล้วยังได้คิวเดิม"
+
+msgid "You choose how many shoppers are let in per minute. When it is their turn they come back to your store with a pass signed with your app's secret, which the plugin checks on your server."
+msgstr "คุณกำหนดจำนวนลูกค้าที่ให้เข้าต่อนาที เมื่อถึงคิว ลูกค้าจะกลับมาที่ร้านพร้อมบัตรผ่านที่ลงลายเซ็นด้วย Secret ของแอป และปลั๊กอินจะตรวจสอบบนเซิร์ฟเวอร์ของคุณ"
+
+msgid "The pass is checked again when they add a protected product to the cart and when they place the order, in the classic checkout and the checkout block. Each place in line can check out once."
+msgstr "บัตรผ่านจะถูกตรวจอีกครั้งเมื่อเพิ่มสินค้าที่ป้องกันไว้ลงตะกร้าและเมื่อสั่งซื้อ ทั้งในหน้าชำระเงินแบบคลาสสิกและบล็อกชำระเงิน แต่ละคิวชำระเงินได้ครั้งเดียว"
+
+msgid "Protect only some products and categories, checkout only, or the whole shop."
+msgstr "ป้องกันเฉพาะบางสินค้าและหมวดหมู่ เฉพาะหน้าชำระเงิน หรือทั้งร้านก็ได้"
+
+msgid "Open, pause or close the room (sold out), set a start time and let more shoppers in by hand from WooCommerce &gt; Waiting room. Live counters show how many are waiting."
+msgstr "เปิด หยุดชั่วคราว หรือปิดห้อง (ขายหมด) ตั้งเวลาเริ่ม และให้ลูกค้าเข้าเพิ่มเองได้จาก WooCommerce &gt; ห้องรอคิว ตัวนับสดแสดงจำนวนคนที่รออยู่"
+
+msgid "The waiting page speaks English, Traditional and Simplified Chinese, Japanese, Korean, Thai and Vietnamese, following your site language."
+msgstr "หน้ารอคิวรองรับภาษาอังกฤษ จีนตัวเต็ม จีนตัวย่อ ญี่ปุ่น เกาหลี ไทย และเวียดนาม ตามภาษาของเว็บไซต์"
+
+msgid "Shop managers can skip the line, and search engines can still read protected product pages (they cannot buy)."
+msgstr "ผู้จัดการร้านข้ามคิวได้ และเสิร์ชเอนจินยังอ่านหน้าสินค้าที่ป้องกันไว้ได้ (แต่ซื้อไม่ได้)"
+
+msgid "The plugin adds almost nothing to your pages: the waiting happens on Hibira, so your server only sees shoppers whose turn has come."
+msgstr "ปลั๊กอินแทบไม่เพิ่มภาระให้หน้าเว็บ: การรอเกิดขึ้นที่ Hibira เซิร์ฟเวอร์ของคุณจึงเห็นเฉพาะลูกค้าที่ถึงคิวแล้ว"
+
+msgid "This plugin uses Hibira (https://hibira.io), a realtime service, to run the waiting room."
+msgstr "ปลั๊กอินนี้ใช้ Hibira (https://hibira.io) ซึ่งเป็นบริการเรียลไทม์ ในการดำเนินการห้องรอคิว"
+
+msgid "Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser."
+msgstr "ลูกค้าที่ไม่มีบัตรผ่านจะถูกเปลี่ยนเส้นทางไปยังหน้ารอคิวบนโฮสต์ของแอป Hibira (ค่าเริ่มต้น ws.hibira.io) Hibira จะได้รับที่อยู่ที่ลูกค้าต้องการเปิด (เพื่อส่งกลับ) ที่อยู่ IP และข้อมูลเบราว์เซอร์เป็นส่วนหนึ่งของการเข้าชม และเก็บลำดับคิวไว้ในเบราว์เซอร์ของลูกค้า"
+
+msgid "From WooCommerce &gt; Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent."
+msgstr "จาก WooCommerce &gt; ห้องรอคิว เซิร์ฟเวอร์ของคุณส่งการตั้งค่าห้อง (ชื่อ อัตราการให้เข้า เวลาเริ่ม อายุบัตรผ่าน ที่อยู่ร้าน และหน้าตาของหน้ารอคิว: ที่อยู่โลโก้ สี ข้อความ และธีม) ไปยัง HTTP API ของ Hibira และอ่านตัวนับของห้อง ไม่มีการส่งข้อมูลลูกค้าหรือคำสั่งซื้อ"
+
+msgid "Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira."
+msgstr "บัตรผ่านถูกตรวจบนเซิร์ฟเวอร์ของคุณด้วย Secret ของแอป การตรวจบัตรผ่านไม่ส่งอะไรไปยัง Hibira"
+
+msgid "Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy"
+msgstr "ข้อกำหนด: https://hibira.io/legal/terms — นโยบายความเป็นส่วนตัว: https://hibira.io/legal/privacy"
+
+msgid "Install and activate the plugin. WooCommerce is required."
+msgstr "ติดตั้งและเปิดใช้งานปลั๊กอิน ต้องมี WooCommerce"
+
+msgid "Create an app at https://hibira.io. The Free plan works."
+msgstr "สร้างแอปที่ https://hibira.io ใช้แพ็กเกจฟรีได้"
+
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
+msgstr "ไปที่ WooCommerce &gt; ห้องรอคิว ใส่ App ID, Key และ Secret แล้วเลือกหน้าที่ต้องใช้บัตรผ่าน จากนั้นบันทึก"
+
+msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
+msgstr "เลือกจำนวนลูกค้าที่ให้เข้าต่อนาที แล้วกด สร้างห้องรอคิว"
+
+msgid "Before the sale, tick Send shoppers through the waiting room and save. Untick it afterwards."
+msgstr "ก่อนเริ่มขาย ให้ติ๊ก ให้ลูกค้าเข้าห้องรอคิวก่อน แล้วบันทึก เมื่อขายเสร็จให้เอาติ๊กออก"
+
+msgid "You can also define <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> and <code>HIBIRA_APP_SECRET</code> in wp-config.php."
+msgstr "คุณยังกำหนด <code>HIBIRA_APP_ID</code>, <code>HIBIRA_APP_KEY</code> และ <code>HIBIRA_APP_SECRET</code> ใน wp-config.php ได้"
+
+msgid "Does it work with page caching?"
+msgstr "ใช้ร่วมกับแคชหน้าเว็บได้ไหม"
+
+msgid "Protected pages are sent with no-cache headers and <code>DONOTCACHEPAGE</code>, which caching plugins respect. If a CDN or host cache serves product pages without asking WordPress, exclude the protected product pages from it, or protect checkout only (checkout is never cached)."
+msgstr "หน้าที่ป้องกันไว้ถูกส่งพร้อมส่วนหัว no-cache และ <code>DONOTCACHEPAGE</code> ซึ่งปลั๊กอินแคชจะปฏิบัติตาม หาก CDN หรือแคชของโฮสต์ส่งหน้าสินค้าโดยไม่ผ่าน WordPress ให้ยกเว้นหน้าสินค้าที่ป้องกันไว้ออกจากแคช หรือป้องกันเฉพาะหน้าชำระเงิน (หน้าชำระเงินไม่ถูกแคช)"
+
+msgid "Can someone share a pass?"
+msgstr "แชร์บัตรผ่านให้คนอื่นได้ไหม"
+
+msgid "A pass can be copied to another browser while it is valid, so the plugin records the place in line on the order and refuses a second paid order with the same place."
+msgstr "บัตรผ่านคัดลอกไปเบราว์เซอร์อื่นได้ระหว่างที่ยังใช้ได้ ปลั๊กอินจึงบันทึกลำดับคิวไว้ในคำสั่งซื้อ และปฏิเสธคำสั่งซื้อที่ชำระเงินครั้งที่สองด้วยคิวเดียวกัน"
+
+msgid "What happens to shoppers already in the cart when I turn it on?"
+msgstr "เมื่อเปิดใช้งาน ลูกค้าที่มีสินค้าในตะกร้าอยู่แล้วจะเป็นอย่างไร"
+
+msgid "They go through the waiting room the next time they open a protected page or place an order."
+msgstr "พวกเขาจะต้องผ่านห้องรอคิวในครั้งถัดไปที่เปิดหน้าที่ป้องกันไว้หรือสั่งซื้อ"
+
+msgid "Shoppers without a pass wait on the hosted waiting page and see their place in line move live."
+msgstr "ลูกค้าที่ไม่มีบัตรผ่านรอในหน้ารอคิวที่โฮสต์ไว้ และเห็นลำดับคิวขยับแบบเรียลไทม์"
+
+msgid "WooCommerce &gt; Waiting room: live counters, open, pause, close and let shoppers in."
+msgstr "WooCommerce &gt; ห้องรอคิว: ตัวนับสด เปิด หยุดชั่วคราว ปิด และให้ลูกค้าเข้า"
+
+msgid "The waiting page follows the site language (7 languages) and the visitor's dark mode."
+msgstr "หน้ารอคิวแสดงตามภาษาของเว็บไซต์ (7 ภาษา) และโหมดมืดของผู้เข้าชม"
+
+msgid "A place in line that already bought is refused at checkout (checkout block shown)."
+msgstr "คิวที่ซื้อไปแล้วจะถูกปฏิเสธตอนชำระเงิน (แสดงบล็อกชำระเงิน)"
+
+msgid "Adding a waiting room product without a pass shows a link to join the line."
+msgstr "การเพิ่มสินค้าในห้องรอคิวโดยไม่มีบัตรผ่านจะแสดงลิงก์ให้เข้าคิว"
+
+msgid "The order shows the shopper's place in line."
+msgstr "คำสั่งซื้อแสดงลำดับคิวของลูกค้า"
+
+msgid "The waiting page with your own logo, colour and message."
+msgstr "หน้ารอคิวพร้อมโลโก้ สี และข้อความของคุณเอง"
+
+msgid "External services"
+msgstr "บริการภายนอก"
+
+msgid "First release: waiting room for products, categories, checkout or the whole shop; pass checked at add to cart and checkout (classic and block); one order per place in line; room controls and live counters in WooCommerce."
+msgstr "รุ่นแรก: ห้องรอคิวสำหรับสินค้า หมวดหมู่ หน้าชำระเงิน หรือทั้งร้าน ตรวจบัตรผ่านตอนเพิ่มลงตะกร้าและชำระเงิน (คลาสสิกและบล็อก) หนึ่งคำสั่งซื้อต่อหนึ่งคิว การควบคุมห้องและตัวนับสดใน WooCommerce"
+
+msgid "The settings page shows a small Hibira header."
+msgstr "หน้าการตั้งค่าแสดงส่วนหัว Hibira ขนาดเล็ก"
+
+msgid "Waiting page look in WooCommerce &gt; Waiting room: your logo, brand colour, message, light or dark theme, and hiding \"Powered by Hibira\" on paid waiting room plans."
+msgstr "ตั้งหน้าตาหน้ารอคิวใน WooCommerce &gt; ห้องรอคิว: โลโก้ สีแบรนด์ ข้อความ ธีมสว่างหรือมืด และซ่อน \"Powered by Hibira\" ในแพ็กเกจห้องรอคิวแบบชำระเงิน"
+
