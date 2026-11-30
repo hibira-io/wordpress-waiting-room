@@ -99,6 +99,11 @@ class Hibira_WR {
 		return $up;
 	}
 
+	/** True when the fail-open rule is on and the waiting page can't be reached right now. */
+	public static function failed_open() {
+		return self::on( 'fail_open' ) && ! self::queue_reachable();
+	}
+
 	/** @return Hibira_WR_Client */
 	public static function client() {
 		$client = new Hibira_WR_Client( trim( self::get( 'app_id' ) ), trim( self::get( 'key' ) ), trim( self::get( 'secret' ) ), self::base_url() );

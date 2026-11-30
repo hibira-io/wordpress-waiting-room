@@ -40,7 +40,7 @@ class Hibira_WR_Gate {
 		if ( Hibira_WR::bypass() || Hibira_WR::current_pass() ) {
 			return;
 		}
-		if ( Hibira_WR::on( 'fail_open' ) && ! Hibira_WR::queue_reachable() ) {
+		if ( Hibira_WR::failed_open() ) {
 			/**
 			 * Fires when a shopper is let in because the waiting page could not be reached.
 			 *
