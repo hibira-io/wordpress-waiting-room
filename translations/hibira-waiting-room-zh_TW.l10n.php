@@ -45,6 +45,7 @@ return array(
 		'Save room' => '儲存等候室',
 		'Saved. Leave empty to keep it.' => '已儲存。留空即保留原值。',
 		'Search engines can still read product pages (they cannot buy)' => '搜尋引擎仍可讀取商品頁（但無法購買）',
+		'Let shoppers in if the waiting room can\'t be reached' => '等候室連不上時，讓顧客直接進入',
 		'Search for a product…' => '搜尋商品…',
 		'Secret' => 'Secret',
 		'Send shoppers through the waiting room' => '讓顧客先進等候室排隊',

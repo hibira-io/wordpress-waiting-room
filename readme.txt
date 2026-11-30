@@ -31,6 +31,7 @@ This plugin uses Hibira (https://hibira.io), a realtime service, to run the wait
 * Shoppers without a pass are redirected to the waiting page on your Hibira app's host (ws.hibira.io by default). Hibira receives the address they wanted to open (so it can send them back), their IP address and their browser details as part of the visit, and stores their place in line in their browser.
 * From WooCommerce > Waiting room, your server sends the room's settings (title, rate, start time, pass lifetime, your store address and the waiting page look: logo address, colour, message and theme) to Hibira's HTTP API and reads the room's counters. No customer or order data is sent.
 * Passes are checked on your server with your app secret; checking a pass sends nothing to Hibira.
+* With "Let shoppers in if the waiting room can't be reached" ticked, your server requests the room's public status from your Hibira app's host at most once every 15 seconds. The request carries only your app key and room name.
 
 Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal/privacy
 
@@ -53,6 +54,10 @@ Protected pages are sent with no-cache headers and `DONOTCACHEPAGE`, which cachi
 = Can someone share a pass? =
 
 A pass can be copied to another browser while it is valid, so the plugin records the place in line on the order and refuses a second paid order with the same place.
+
+= What if the waiting room can't be reached? =
+
+By default shoppers without a pass are still sent to the waiting page. Tick "Let shoppers in if the waiting room can't be reached" to let them in instead when the waiting page doesn't answer within 1.5 seconds (or answers with a server error). The check runs at most once every 15 seconds per room.
 
 = What happens to shoppers already in the cart when I turn it on? =
 

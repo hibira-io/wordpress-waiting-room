@@ -27,6 +27,12 @@ add to cart / checkout ──► pass checked again; the order records the place
   controls and the waiting page look (logo, brand colour, message, theme,
   hiding "Powered by Hibira" on paid plans) through the signed API.
 
+Fail open: with the "Let shoppers in if the waiting room can't be reached" rule
+(`hibira_wr_fail_open`), the gate checks `GET /waitroom/KEY/ROOM` (1.5 s,
+`hibira_wr_fail_open_timeout`) before redirecting, caches the answer for 15 s in
+a transient, and lets the shopper in on a timeout, network error or 5xx. The
+action `hibira_wr_fail_open` fires for each shopper let in this way.
+
 Filters: `hibira_wr_bypass`, `hibira_wr_protected_request`,
 `hibira_wr_waiting_page_url`, `hibira_wr_secrets` (add the old secret during a
 rotation), `hibira_wr_client`.
@@ -58,3 +64,4 @@ WooCommerce 排隊等候室外掛：搶購、限量開賣時，沒有通行證�
 輪到時帶著用 app secret 簽名的 pass 回到商店；外掛在伺服器端驗證 pass、存成 HttpOnly cookie，並在加入購物車與結帳
 （傳統結帳與區塊結帳）時再驗一次，每個排隊號碼只能下一張已付款訂單。可設定只保護指定商品/分類、只保護結帳或整個商店；
 在「WooCommerce → 等候室」可看即時人數、開啟/暫停/關閉、設定開始時間與手動放行，也能設定等候頁的 Logo、品牌色、說明文字、淺色/深色主題，付費方案可隱藏「Powered by Hibira」。
+勾選「等候室連不上時讓顧客直接進入」後，導去等候頁前會先檢查房間狀態（1.5 秒逾時、每個房間 15 秒最多檢查一次），逾時、網路錯誤或 5xx 時直接放行，避免網路問題讓商品頁打不開。預設關閉。

@@ -45,6 +45,7 @@ return array(
 		'Save room' => '待合室を保存',
 		'Saved. Leave empty to keep it.' => '保存済み。空欄のままなら変更しません。',
 		'Search engines can still read product pages (they cannot buy)' => '検索エンジンは商品ページを読めます（購入はできません）',
+		'Let shoppers in if the waiting room can\'t be reached' => '待合室に接続できないときは、お客様をそのまま通す',
 		'Search for a product…' => '商品を検索…',
 		'Secret' => 'Secret',
 		'Send shoppers through the waiting room' => 'お客様を待合室に並ばせる',

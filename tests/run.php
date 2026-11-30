@@ -78,6 +78,24 @@ $t->admit( 'drop', 5 );
 check( 'admit', 'POST' === $seen['method'] && false !== strpos( $seen['url'], '/waiting_rooms/drop/admit?' ) && '{"count":5}' === $seen['body'] );
 check( 'not configured', 'hibira_config' === ( new Hibira_WR_Client( '', '', '', 'x' ) )->room( 'a' )->get_error_code() );
 
+// The fail-open check reaches the public status, unsigned.
+$probe = function ( $answer ) use ( &$seen ) {
+	return new Hibira_WR_Client(
+		'app-1',
+		'pk_k',
+		's',
+		'https://ws.hibira.io',
+		function ( $method, $url, $body ) use ( &$seen, $answer ) {
+			$seen = compact( 'method', 'url' );
+			return $answer;
+		}
+	);
+};
+check( 'reachable 200', true === $probe( array( 200, '{}' ) )->reachable( 'drop' ) && 'https://ws.hibira.io/waitroom/pk_k/drop' === $seen['url'] && 'GET' === $seen['method'], wp_json_encode( $seen ) );
+check( 'reachable 404 still answers', true === $probe( array( 404, '{}' ) )->reachable( 'drop' ) );
+check( 'unreachable 522', false === $probe( array( 522, '' ) )->reachable( 'drop' ) );
+check( 'unreachable timeout', false === $probe( new WP_Error( 'http_request_failed', 'timed out' ) )->reachable( 'drop' ) );
+
 // Round trip against a local server: create, join, admit, pass, verify.
 $host = getenv( 'HIBIRA_TEST_HOST' );
 if ( $host ) {

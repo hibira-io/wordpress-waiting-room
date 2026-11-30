@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- New rule "Let shoppers in if the waiting room can't be reached" (off by default). Before sending a shopper without a pass to the waiting page, the plugin checks the room's public status (1.5 s timeout, one check per room every 15 seconds). A timeout, network error or 5xx lets the shopper in. Filter `hibira_wr_fail_open_timeout`, action `hibira_wr_fail_open`.
+
 ## 0.1.1
 
 - Waiting page look in WooCommerce → Waiting room: logo, brand colour, message, light/dark theme, and hiding "Powered by Hibira" on paid waiting room plans. Saved on the Hibira room.

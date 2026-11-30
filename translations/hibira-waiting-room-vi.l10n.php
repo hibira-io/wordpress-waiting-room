@@ -45,6 +45,7 @@ return array(
 		'Save room' => 'Lưu phòng',
 		'Saved. Leave empty to keep it.' => 'Đã lưu. Để trống để giữ nguyên.',
 		'Search engines can still read product pages (they cannot buy)' => 'Công cụ tìm kiếm vẫn đọc được trang sản phẩm (không mua được)',
+		'Let shoppers in if the waiting room can\'t be reached' => 'Cho khách vào thẳng nếu không kết nối được phòng chờ',
 		'Search for a product…' => 'Tìm sản phẩm…',
 		'Secret' => 'Secret',
 		'Send shoppers through the waiting room' => 'Cho khách vào phòng chờ trước',

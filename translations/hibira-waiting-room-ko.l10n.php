@@ -45,6 +45,7 @@ return array(
 		'Save room' => '대기실 저장',
 		'Saved. Leave empty to keep it.' => '저장됨. 비워 두면 그대로 유지됩니다.',
 		'Search engines can still read product pages (they cannot buy)' => '검색 엔진은 상품 페이지를 읽을 수 있음(구매 불가)',
+		'Let shoppers in if the waiting room can\'t be reached' => '대기실에 연결할 수 없으면 고객을 바로 들여보내기',
 		'Search for a product…' => '상품 검색…',
 		'Secret' => 'Secret',
 		'Send shoppers through the waiting room' => '고객을 대기실로 보내기',

@@ -40,6 +40,15 @@ class Hibira_WR_Gate {
 		if ( Hibira_WR::bypass() || Hibira_WR::current_pass() ) {
 			return;
 		}
+		if ( Hibira_WR::on( 'fail_open' ) && ! Hibira_WR::queue_reachable() ) {
+			/**
+			 * Fires when a shopper is let in because the waiting page could not be reached.
+			 *
+			 * @param string $url The page the shopper asked for.
+			 */
+			do_action( 'hibira_wr_fail_open', self::current_url() );
+			return;
+		}
 		wp_redirect( Hibira_WR::waiting_page_url( self::current_url() ), 302, 'Hibira Waiting Room' ); // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- the waiting page is on the Hibira host.
 		exit;
 	}

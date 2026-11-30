@@ -26,6 +26,7 @@ class Hibira_WR {
 			'skip_staff'    => 'yes',
 			'skip_bots'     => 'yes',
 			'once_per_pass' => 'yes',
+			'fail_open'     => 'no',
 		);
 	}
 
@@ -73,6 +74,29 @@ class Hibira_WR {
 			return $host;
 		}
 		return 'https://' . preg_replace( '#^wss?://#', '', $host );
+	}
+
+	/**
+	 * Whether shoppers can reach the waiting page right now, for the
+	 * "let shoppers in if the waiting room can't be reached" rule. One check
+	 * per room is kept for 15 seconds, so a busy store sends at most one
+	 * check every 15 seconds.
+	 */
+	public static function queue_reachable() {
+		$cache = self::PREFIX . 'up_' . md5( self::base_url() . '|' . self::get( 'key' ) . '|' . self::room() );
+		$known = get_transient( $cache );
+		if ( 'yes' === $known || 'no' === $known ) {
+			return 'yes' === $known;
+		}
+		/**
+		 * Filters how long, in seconds, to wait for the waiting page before letting a shopper in.
+		 *
+		 * @param float $timeout
+		 */
+		$timeout = (float) apply_filters( 'hibira_wr_fail_open_timeout', 1.5 );
+		$up      = self::client()->reachable( self::room(), $timeout );
+		set_transient( $cache, $up ? 'yes' : 'no', 15 );
+		return $up;
 	}
 
 	/** @return Hibira_WR_Client */
