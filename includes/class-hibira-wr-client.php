@@ -31,6 +31,35 @@ class Hibira_WR_Client {
 		$this->transport = $transport;
 	}
 
+	/**
+	 * Whether the room's public status answers within $timeout seconds, the
+	 * way a shopper's browser would reach the waiting page. A network error,
+	 * a timeout or a 5xx is false.
+	 */
+	public function reachable( $room, $timeout = 1.5 ) {
+		$url = $this->base . '/waitroom/' . rawurlencode( $this->key ) . '/' . rawurlencode( $room );
+		if ( $this->transport ) {
+			$out = call_user_func( $this->transport, 'GET', $url, '' );
+			if ( is_wp_error( $out ) ) {
+				return false;
+			}
+			$status = (int) $out[0];
+		} else {
+			$res = wp_remote_get(
+				$url,
+				array(
+					'timeout'     => $timeout,
+					'redirection' => 0,
+				)
+			);
+			if ( is_wp_error( $res ) ) {
+				return false;
+			}
+			$status = (int) wp_remote_retrieve_response_code( $res );
+		}
+		return $status > 0 && $status < 500;
+	}
+
 	/** @return array|WP_Error The room and its live counters. */
 	public function room( $room ) {
 		return $this->request( 'GET', '/waiting_rooms/' . rawurlencode( $room ), '' );

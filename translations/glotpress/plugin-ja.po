@@ -130,6 +130,9 @@ msgstr "保存済み。空欄のままなら変更しません。"
 msgid "Search engines can still read product pages (they cannot buy)"
 msgstr "検索エンジンは商品ページを読めます（購入はできません）"
 
+msgid "Let shoppers in if the waiting room can't be reached"
+msgstr "待合室に接続できないときは、お客様をそのまま通す"
+
 msgid "Search for a product…"
 msgstr "商品を検索…"
 

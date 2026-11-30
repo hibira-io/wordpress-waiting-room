@@ -130,6 +130,9 @@ msgstr "저장됨. 비워 두면 그대로 유지됩니다."
 msgid "Search engines can still read product pages (they cannot buy)"
 msgstr "검색 엔진은 상품 페이지를 읽을 수 있음(구매 불가)"
 
+msgid "Let shoppers in if the waiting room can't be reached"
+msgstr "대기실에 연결할 수 없으면 고객을 바로 들여보내기"
+
 msgid "Search for a product…"
 msgstr "상품 검색…"
 

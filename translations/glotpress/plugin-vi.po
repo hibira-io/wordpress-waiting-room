@@ -130,6 +130,9 @@ msgstr "Đã lưu. Để trống để giữ nguyên."
 msgid "Search engines can still read product pages (they cannot buy)"
 msgstr "Công cụ tìm kiếm vẫn đọc được trang sản phẩm (không mua được)"
 
+msgid "Let shoppers in if the waiting room can't be reached"
+msgstr "Cho khách vào thẳng nếu không kết nối được phòng chờ"
+
 msgid "Search for a product…"
 msgstr "Tìm sản phẩm…"
 

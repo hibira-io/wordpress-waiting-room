@@ -91,6 +91,7 @@ class Hibira_WR_Admin {
 		register_setting( $group, $p . 'skip_staff', $yesno );
 		register_setting( $group, $p . 'skip_bots', $yesno );
 		register_setting( $group, $p . 'once_per_pass', $yesno );
+		register_setting( $group, $p . 'fail_open', $yesno );
 	}
 
 	private static function url( $args = array() ) {
@@ -351,6 +352,7 @@ class Hibira_WR_Admin {
 			'once_per_pass' => __( 'Each place in line can check out once', 'hibira-waiting-room' ),
 			'skip_staff'    => __( 'Shop managers skip the line', 'hibira-waiting-room' ),
 			'skip_bots'     => __( 'Search engines can still read product pages (they cannot buy)', 'hibira-waiting-room' ),
+			'fail_open'     => __( 'Let shoppers in if the waiting room can\'t be reached', 'hibira-waiting-room' ),
 		);
 		foreach ( $rules as $name => $label ) {
 			echo '<label><input type="hidden" name="' . esc_attr( $p . $name ) . '" value="no"><input type="checkbox" name="' . esc_attr( $p . $name ) . '" value="yes"' . checked( Hibira_WR::on( $name ), true, false ) . '> ' . esc_html( $label ) . '</label><br>';

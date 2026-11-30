@@ -51,7 +51,7 @@ class Hibira_WR_Checkout {
 		}
 		$pass = Hibira_WR::current_pass();
 		if ( ! $pass ) {
-			return self::queue_message();
+			return Hibira_WR::failed_open() ? '' : self::queue_message();
 		}
 		if ( Hibira_WR::on( 'once_per_pass' ) && '' !== $pass['ticket'] && self::ticket_used( $pass['ticket'], $order ? $order->get_id() : 0 ) ) {
 			return __( 'This place in line has already been used for an order. Each place in the waiting room can check out once.', 'hibira-waiting-room' );
@@ -70,7 +70,7 @@ class Hibira_WR_Checkout {
 		if ( ! $passed || ! Hibira_WR::active() || ! Hibira_WR::product_protected( $variation_id ? $variation_id : $product_id ) ) {
 			return $passed;
 		}
-		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() ) {
+		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() || Hibira_WR::failed_open() ) {
 			return $passed;
 		}
 		wc_add_notice( self::queue_message( (string) get_permalink( $product_id ) ), 'error' );
@@ -82,7 +82,7 @@ class Hibira_WR_Checkout {
 		if ( ! Hibira_WR::active() || ! $product || ! Hibira_WR::product_protected( $product->get_id() ) ) {
 			return;
 		}
-		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() ) {
+		if ( Hibira_WR::bypass( true ) || Hibira_WR::current_pass() || Hibira_WR::failed_open() ) {
 			return;
 		}
 		throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( wp_strip_all_tags( self::queue_message( (string) get_permalink( $product->get_parent_id() ? $product->get_parent_id() : $product->get_id() ) ) ) ), 403 );

@@ -45,6 +45,7 @@ return array(
 		'Save room' => 'บันทึกห้อง',
 		'Saved. Leave empty to keep it.' => 'บันทึกแล้ว เว้นว่างไว้เพื่อใช้ค่าเดิม',
 		'Search engines can still read product pages (they cannot buy)' => 'เครื่องมือค้นหายังอ่านหน้าสินค้าได้ (ซื้อไม่ได้)',
+		'Let shoppers in if the waiting room can\'t be reached' => 'ให้ลูกค้าเข้าได้เลยหากเชื่อมต่อห้องรอไม่ได้',
 		'Search for a product…' => 'ค้นหาสินค้า…',
 		'Secret' => 'Secret',
 		'Send shoppers through the waiting room' => 'ให้ลูกค้าเข้าห้องรอคิวก่อน',

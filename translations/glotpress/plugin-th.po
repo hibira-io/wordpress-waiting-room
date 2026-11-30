@@ -130,6 +130,9 @@ msgstr "บันทึกแล้ว เว้นว่างไว้เพ�
 msgid "Search engines can still read product pages (they cannot buy)"
 msgstr "เครื่องมือค้นหายังอ่านหน้าสินค้าได้ (ซื้อไม่ได้)"
 
+msgid "Let shoppers in if the waiting room can't be reached"
+msgstr "ให้ลูกค้าเข้าได้เลยหากเชื่อมต่อห้องรอไม่ได้"
+
 msgid "Search for a product…"
 msgstr "ค้นหาสินค้า…"
 
