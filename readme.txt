@@ -4,7 +4,7 @@ Tags: woocommerce, waiting room, queue, flash sale, product drop
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.1
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,10 +75,16 @@ They go through the waiting room the next time they open a protected page or pla
 
 == Upgrade Notice ==
 
+= 0.2.0 =
+Adds an optional rule that lets shoppers in when the waiting room can't be reached.
+
 = 0.1.1 =
 Adds logo, colour, message and theme settings for the waiting page.
 
 == Changelog ==
+
+= 0.2.0 =
+* New option "Let shoppers in if the waiting room can't be reached" (off by default): if the room's status check times out or fails, shoppers go straight in, including at add to cart and checkout.
 
 = 0.1.1 =
 * Waiting page look in WooCommerce > Waiting room: your logo, brand colour, message, light or dark theme, and hiding "Powered by Hibira" on paid waiting room plans.

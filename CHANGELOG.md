@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - New rule "Let shoppers in if the waiting room can't be reached" (off by default). Before sending a shopper without a pass to the waiting page, the plugin checks the room's public status (1.5 s timeout, one check per room every 15 seconds). A timeout, network error or 5xx lets the shopper in, including at add to cart and checkout. Filter `hibira_wr_fail_open_timeout`, action `hibira_wr_fail_open`.
 
