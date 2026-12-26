@@ -50,6 +50,8 @@ Playwright (setup in the header of the file): queue, admit from the admin
 page, pass cookie, block checkout, one order per place, add to cart refused
 without a pass (classic and Store API), search engines and unprotected
 products not affected.
+`tests/e2e/one-order-per-place.php` (`wp eval-file`) checks one order per place
+with both ways WooCommerce stores orders; run it after any change there.
 
 Release: bump `Version` in `hibira-waiting-room.php` and `Stable tag` in
 `readme.txt`, update `CHANGELOG.md`, then publish a GitHub Release tagged

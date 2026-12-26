@@ -20,6 +20,8 @@ class Hibira_WR_Checkout {
 		add_action( 'woocommerce_after_checkout_validation', array( __CLASS__, 'classic_validation' ), 10, 2 );
 		add_action( 'woocommerce_checkout_create_order', array( __CLASS__, 'classic_create_order' ), 10, 1 );
 		add_action( 'woocommerce_store_api_checkout_update_order_from_request', array( __CLASS__, 'block_checkout' ), 10, 1 );
+		add_action( 'woocommerce_before_pay_action', array( __CLASS__, 'classic_pay' ), 10, 1 );
+		add_action( 'woocommerce_store_api_checkout_order_processed', array( __CLASS__, 'block_pay' ), 10, 1 );
 		add_action( 'woocommerce_admin_order_data_after_order_details', array( __CLASS__, 'admin_order_note' ) );
 	}
 
@@ -54,9 +56,49 @@ class Hibira_WR_Checkout {
 			return Hibira_WR::failed_open() ? '' : self::queue_message();
 		}
 		if ( Hibira_WR::on( 'once_per_pass' ) && '' !== $pass['ticket'] && self::ticket_used( $pass['ticket'], $order ? $order->get_id() : 0 ) ) {
-			return __( 'This place in line has already been used for an order. Each place in the waiting room can check out once.', 'hibira-waiting-room' );
+			return self::used_message();
 		}
 		return '';
+	}
+
+	private static function used_message() {
+		return __( 'This place in line has already been used for an order. Each place in the waiting room can check out once.', 'hibira-waiting-room' );
+	}
+
+	/**
+	 * True when this order's place in line has since paid for another order.
+	 * Goes by the ticket on the order, since a payment link works without the pass cookie.
+	 *
+	 * @param WC_Order $order
+	 */
+	private static function paid_elsewhere( $order ) {
+		if ( ! Hibira_WR::active() || ! Hibira_WR::on( 'once_per_pass' ) || Hibira_WR::bypass( true ) ) {
+			return false;
+		}
+		$ticket = (string) $order->get_meta( self::META_TICKET );
+		return '' !== $ticket && self::ticket_used( $ticket, $order->get_id() );
+	}
+
+	/**
+	 * Paying for an existing order on the order-pay page. WooCommerce takes no payment while there is an error notice.
+	 *
+	 * @param WC_Order $order
+	 */
+	public static function classic_pay( $order ) {
+		if ( self::paid_elsewhere( $order ) ) {
+			wc_add_notice( self::used_message(), 'error' );
+		}
+	}
+
+	/**
+	 * The last step before the checkout block or the Store API takes a payment, for new and existing orders.
+	 *
+	 * @param WC_Order $order
+	 */
+	public static function block_pay( $order ) {
+		if ( self::paid_elsewhere( $order ) ) {
+			throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'hibira_waiting_room', esc_html( self::used_message() ), 403 );
+		}
 	}
 
 	/** @param string $return_url Where the shopper comes back to; the checkout when empty. */
@@ -140,19 +182,24 @@ class Hibira_WR_Checkout {
 			},
 			array_unique( array_merge( wc_get_is_paid_statuses(), array( 'on-hold' ) ) )
 		);
-		$ids      = wc_get_orders(
-			array(
-				'limit'      => 2,
-				'return'     => 'ids',
-				'status'     => $statuses,
-				'meta_query' => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- one indexed lookup at checkout.
-					array(
-						'key'   => self::META_TICKET,
-						'value' => $ticket,
-					),
-				),
-			)
+		$args     = array(
+			'limit'  => 2,
+			'return' => 'ids',
+			'status' => $statuses,
 		);
+		// wc_get_orders() drops meta_query without a word when orders are stored as posts, and meta_key when they are not.
+		if ( \Automattic\WooCommerce\Utilities\OrderUtil::custom_orders_table_usage_is_enabled() ) {
+			$args['meta_query'] = array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- one indexed lookup at checkout.
+				array(
+					'key'   => self::META_TICKET,
+					'value' => $ticket,
+				),
+			);
+		} else {
+			$args['meta_key']   = self::META_TICKET; // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- one indexed lookup at checkout.
+			$args['meta_value'] = $ticket; // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_value -- as above.
+		}
+		$ids = wc_get_orders( $args );
 		foreach ( $ids as $id ) {
 			if ( (int) $id !== (int) $except_order_id ) {
 				return true;

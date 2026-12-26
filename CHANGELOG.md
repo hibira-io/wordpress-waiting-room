@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: on stores that keep orders in WordPress posts (High-Performance Order Storage off), every shopper was refused at checkout with "This place in line has already been used" once the store had any paid order.
+- Fixed: a place in line that has paid for one order can no longer pay for another unpaid order made with the same place, on the order-pay page or through the Store API.
+
 ## 0.2.0
 
 - New rule "Let shoppers in if the waiting room can't be reached" (off by default). Before sending a shopper without a pass to the waiting page, the plugin checks the room's public status (1.5 s timeout, one check per room every 15 seconds). A timeout, network error or 5xx lets the shopper in, including at add to cart and checkout. Filter `hibira_wr_fail_open_timeout`, action `hibira_wr_fail_open`.
