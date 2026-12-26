@@ -58,6 +58,10 @@ Release: bump `Version` in `hibira-waiting-room.php` and `Stable tag` in
 WordPress.org over SVN (repository secret `SVN_PASSWORD`, once the plugin is
 approved).
 
+After testing a new WordPress release, raise `Tested up to` in `readme.txt`
+and run `wporg-deploy` by hand with **tested_up_to_only**: it changes that header
+on the published version, with no new version and no code.
+
 ## 中文摘要
 
 WooCommerce 排隊等候室外掛：搶購、限量開賣時，沒有通行證（pass）的顧客會被導到 Hibira 的託管等候頁排隊，
