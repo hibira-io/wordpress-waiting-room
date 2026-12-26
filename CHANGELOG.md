@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1
 
 - Fixed: on stores that keep orders in WordPress posts (High-Performance Order Storage off), every shopper was refused at checkout with "This place in line has already been used" once the store had any paid order.
 - Fixed: a place in line that has paid for one order can no longer pay for another unpaid order made with the same place, on the order-pay page or through the Store API.

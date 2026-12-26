@@ -4,7 +4,7 @@ Tags: woocommerce, waiting room, queue, flash sale, product drop
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,9 @@ They go through the waiting room the next time they open a protected page or pla
 
 == Upgrade Notice ==
 
+= 0.2.1 =
+Fixes shoppers being refused at checkout on stores with High-Performance Order Storage off.
+
 = 0.2.0 =
 Adds an optional rule that lets shoppers in when the waiting room can't be reached.
 
@@ -82,6 +85,10 @@ Adds an optional rule that lets shoppers in when the waiting room can't be reach
 Adds logo, colour, message and theme settings for the waiting page.
 
 == Changelog ==
+
+= 0.2.1 =
+* Fixed: on stores that keep orders in WordPress posts (High-Performance Order Storage off), shoppers were refused at checkout with "This place in line has already been used" once the store had any paid order.
+* Fixed: a place in line that has paid for one order can no longer pay for another unpaid order made with the same place.
 
 = 0.2.0 =
 * New option "Let shoppers in if the waiting room can't be reached" (off by default): if the room's status check times out or fails, shoppers go straight in, including at add to cart and checkout.
