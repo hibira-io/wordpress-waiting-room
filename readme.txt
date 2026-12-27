@@ -38,8 +38,8 @@ Terms: https://hibira.io/legal/terms — Privacy policy: https://hibira.io/legal
 == Installation ==
 
 1. Install and activate the plugin. WooCommerce is required.
-2. Create an app at https://hibira.io. The Free plan works.
-3. Go to WooCommerce > Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save.
+2. Make a waiting room at https://hibira.io/portal/waiting-rooms and copy the App ID, key and secret it gives you. The Free plan works.
+3. Go to WooCommerce > Waiting room, enter the App ID, key, secret and the same room name, and choose which pages need a pass. Save.
 4. Choose how many shoppers to let in per minute and press Create the waiting room.
 5. Before the sale, tick Send shoppers through the waiting room and save. Untick it afterwards.
 

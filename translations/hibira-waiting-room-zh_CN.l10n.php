@@ -10,7 +10,7 @@ return array(
 		'Close (sold out)' => '关闭（售罄）',
 		'Closed' => '已关闭',
 		'Closed: no new places (sold out). Passes already given stay valid.' => '已关闭：不再发新号码（售罄）。已发出的通行证在到期前仍然有效。',
-		'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.' => '在 %s 创建免费应用，复制 App ID、Key 和 Secret。通行证用 Secret 签名，所以只有你的商店能验证。',
+		'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.' => '在 %s 创建免费等候室，复制页面上的 App ID、Key 和 Secret，并在下方填写相同的等候室名称。通行证用 Secret 签名，所以只有你的商店能验证。',
 		'Create the waiting room' => '创建等候室',
 		'Each place in line can check out once' => '每个排队号码只能结账一次',
 		'Enter how many shoppers to let in.' => '请输入要放行的人数。',

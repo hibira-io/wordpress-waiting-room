@@ -53,11 +53,11 @@ msgstr "ข้อกำหนด: https://hibira.io/legal/terms — นโยบ
 msgid "Install and activate the plugin. WooCommerce is required."
 msgstr "ติดตั้งและเปิดใช้งานปลั๊กอิน ต้องมี WooCommerce"
 
-msgid "Create an app at https://hibira.io. The Free plan works."
-msgstr "สร้างแอปที่ https://hibira.io ใช้แพ็กเกจฟรีได้"
+msgid "Make a waiting room at https://hibira.io/portal/waiting-rooms and copy the App ID, key and secret it gives you. The Free plan works."
+msgstr "สร้างห้องรอคิวที่ https://hibira.io/portal/waiting-rooms แล้วคัดลอก App ID, Key และ Secret ที่ได้ ใช้แพ็กเกจฟรีได้"
 
-msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
-msgstr "ไปที่ WooCommerce &gt; ห้องรอคิว ใส่ App ID, Key และ Secret แล้วเลือกหน้าที่ต้องใช้บัตรผ่าน จากนั้นบันทึก"
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key, secret and the same room name, and choose which pages need a pass. Save."
+msgstr "ไปที่ WooCommerce &gt; ห้องรอคิว ใส่ App ID, Key, Secret และชื่อห้องเดียวกัน แล้วเลือกหน้าที่ต้องใช้บัตรผ่าน จากนั้นบันทึก"
 
 msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
 msgstr "เลือกจำนวนลูกค้าที่ให้เข้าต่อนาที แล้วกด สร้างห้องรอคิว"

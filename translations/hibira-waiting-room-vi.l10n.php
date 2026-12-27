@@ -10,7 +10,7 @@ return array(
 		'Close (sold out)' => 'Đóng (hết hàng)',
 		'Closed' => 'Đã đóng',
 		'Closed: no new places (sold out). Passes already given stay valid.' => 'Đã đóng: không cấp số mới (hết hàng). Vé đã cấp vẫn dùng được đến khi hết hạn.',
-		'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.' => 'Tạo ứng dụng miễn phí tại %s rồi sao chép App ID, Key và Secret. Vé được ký bằng Secret nên chỉ cửa hàng của bạn kiểm tra được.',
+		'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.' => 'Tạo phòng chờ miễn phí tại %s rồi sao chép App ID, Key và Secret được cấp. Dùng cùng tên phòng ở bên dưới. Vé được ký bằng Secret nên chỉ cửa hàng của bạn kiểm tra được.',
 		'Create the waiting room' => 'Tạo phòng chờ',
 		'Each place in line can check out once' => 'Mỗi số thứ tự chỉ thanh toán một lần',
 		'Enter how many shoppers to let in.' => 'Nhập số khách cần cho vào.',

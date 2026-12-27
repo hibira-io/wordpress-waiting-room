@@ -53,11 +53,11 @@ msgstr "Điều khoản: https://hibira.io/legal/terms — Chính sách quyền 
 msgid "Install and activate the plugin. WooCommerce is required."
 msgstr "Cài đặt và kích hoạt plugin. Cần có WooCommerce."
 
-msgid "Create an app at https://hibira.io. The Free plan works."
-msgstr "Tạo ứng dụng tại https://hibira.io. Gói Miễn phí là đủ."
+msgid "Make a waiting room at https://hibira.io/portal/waiting-rooms and copy the App ID, key and secret it gives you. The Free plan works."
+msgstr "Tạo phòng chờ tại https://hibira.io/portal/waiting-rooms rồi sao chép App ID, Key và Secret được cấp. Gói Miễn phí là đủ."
 
-msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key and secret, and choose which pages need a pass. Save."
-msgstr "Vào WooCommerce &gt; Phòng chờ, nhập App ID, Key và Secret, chọn những trang cần vé rồi lưu."
+msgid "Go to WooCommerce &gt; Waiting room, enter the App ID, key, secret and the same room name, and choose which pages need a pass. Save."
+msgstr "Vào WooCommerce &gt; Phòng chờ, nhập App ID, Key, Secret và cùng tên phòng, chọn những trang cần vé rồi lưu."
 
 msgid "Choose how many shoppers to let in per minute and press Create the waiting room."
 msgstr "Chọn số khách được vào mỗi phút và nhấn Tạo phòng chờ."

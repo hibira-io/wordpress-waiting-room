@@ -10,7 +10,7 @@ return array(
 		'Close (sold out)' => '마감(품절)',
 		'Closed' => '마감됨',
 		'Closed: no new places (sold out). Passes already given stay valid.' => '마감됨: 새 대기 번호를 발급하지 않습니다(품절). 이미 발급된 패스는 만료 전까지 유효합니다.',
-		'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.' => '%s에서 무료 앱을 만들고 App ID, Key, Secret을 복사하세요. 패스는 Secret으로 서명되므로 내 스토어만 확인할 수 있습니다.',
+		'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.' => '%s에서 무료 대기실을 만들고 표시된 App ID, Key, Secret을 복사하세요. 아래에는 같은 대기실 이름을 입력하세요. 패스는 Secret으로 서명되므로 내 스토어만 확인할 수 있습니다.',
 		'Create the waiting room' => '대기실 만들기',
 		'Each place in line can check out once' => '대기 번호마다 결제는 한 번만',
 		'Enter how many shoppers to let in.' => '입장시킬 인원을 입력하세요.',

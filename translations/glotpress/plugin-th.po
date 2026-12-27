@@ -24,8 +24,8 @@ msgstr "ปิดแล้ว"
 msgid "Closed: no new places (sold out). Passes already given stay valid."
 msgstr "ปิดแล้ว: ไม่ออกคิวใหม่ (ขายหมด) บัตรผ่านที่ออกไปแล้วยังใช้ได้จนหมดอายุ"
 
-msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
-msgstr "สร้างแอปฟรีที่ %s แล้วคัดลอก App ID, Key และ Secret บัตรผ่านเซ็นด้วย Secret จึงมีเพียงร้านของคุณที่ตรวจสอบได้"
+msgid "Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them."
+msgstr "สร้างห้องรอคิวฟรีที่ %s แล้วคัดลอก App ID, Key และ Secret ที่ได้ และใส่ชื่อห้องเดียวกันด้านล่าง บัตรผ่านเซ็นด้วย Secret จึงมีเพียงร้านของคุณที่ตรวจสอบได้"
 
 msgid "Create the waiting room"
 msgstr "สร้างห้องรอคิว"

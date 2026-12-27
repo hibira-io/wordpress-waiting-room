@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Setup steps: a waiting room no longer needs a Hibira app first. The first room made at hibira.io gives the App ID, key and secret.
+
 ## 0.2.1
 
 - Fixed: on stores that keep orders in WordPress posts (High-Performance Order Storage off), every shopper was refused at checkout with "This place in line has already been used" once the store had any paid order.
