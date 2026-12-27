@@ -361,7 +361,7 @@ class Hibira_WR_Admin {
 
 		echo '<h2>' . esc_html__( 'Hibira app', 'hibira-waiting-room' ) . '</h2>';
 		/* translators: %s: link to the Hibira portal. */
-		echo '<p>' . wp_kses_post( sprintf( __( 'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.', 'hibira-waiting-room' ), '<a href="https://hibira.io/portal" target="_blank" rel="noopener">hibira.io</a>' ) ) . '</p>';
+		echo '<p>' . wp_kses_post( sprintf( __( 'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.', 'hibira-waiting-room' ), '<a href="https://hibira.io/portal/waiting-rooms" target="_blank" rel="noopener">hibira.io</a>' ) ) . '</p>';
 		echo '<table class="form-table" role="presentation">';
 		echo '<tr><th scope="row"><label for="hibira-wr-app">' . esc_html__( 'App ID', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-app" class="regular-text" name="' . esc_attr( $p ) . 'app_id" value="' . esc_attr( Hibira_WR::get( 'app_id' ) ) . '"' . esc_attr( $locked( 'HIBIRA_APP_ID' ) ) . '></td></tr>';
 		echo '<tr><th scope="row"><label for="hibira-wr-key">' . esc_html__( 'Key', 'hibira-waiting-room' ) . '</label></th><td><input id="hibira-wr-key" class="regular-text" name="' . esc_attr( $p ) . 'key" value="' . esc_attr( Hibira_WR::get( 'key' ) ) . '"' . esc_attr( $locked( 'HIBIRA_APP_KEY' ) ) . '></td></tr>';

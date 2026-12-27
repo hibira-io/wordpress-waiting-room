@@ -10,7 +10,7 @@ return array(
 		'Close (sold out)' => '終了（完売）',
 		'Closed' => '終了',
 		'Closed: no new places (sold out). Passes already given stay valid.' => '終了：新しい整理番号は発行しません（完売）。発行済みのパスは期限まで有効です。',
-		'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.' => '%s で無料のアプリを作成し、App ID・Key・Secret をコピーしてください。パスは Secret で署名されるため、検証できるのはあなたのストアだけです。',
+		'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.' => '%s で無料の待合室を作成し、表示された App ID・Key・Secret をコピーしてください。下の「待合室の名前」には同じ名前を入力します。パスは Secret で署名されるため、検証できるのはあなたのストアだけです。',
 		'Create the waiting room' => '待合室を作成',
 		'Each place in line can check out once' => '整理番号ごとにチェックアウトは 1 回まで',
 		'Enter how many shoppers to let in.' => '入場させる人数を入力してください。',

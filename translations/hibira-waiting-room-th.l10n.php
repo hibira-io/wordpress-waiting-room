@@ -10,7 +10,7 @@ return array(
 		'Close (sold out)' => 'ปิด (ขายหมด)',
 		'Closed' => 'ปิดแล้ว',
 		'Closed: no new places (sold out). Passes already given stay valid.' => 'ปิดแล้ว: ไม่ออกคิวใหม่ (ขายหมด) บัตรผ่านที่ออกไปแล้วยังใช้ได้จนหมดอายุ',
-		'Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them.' => 'สร้างแอปฟรีที่ %s แล้วคัดลอก App ID, Key และ Secret บัตรผ่านเซ็นด้วย Secret จึงมีเพียงร้านของคุณที่ตรวจสอบได้',
+		'Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them.' => 'สร้างห้องรอคิวฟรีที่ %s แล้วคัดลอก App ID, Key และ Secret ที่ได้ และใส่ชื่อห้องเดียวกันด้านล่าง บัตรผ่านเซ็นด้วย Secret จึงมีเพียงร้านของคุณที่ตรวจสอบได้',
 		'Create the waiting room' => 'สร้างห้องรอคิว',
 		'Each place in line can check out once' => 'แต่ละคิวชำระเงินได้ครั้งเดียว',
 		'Enter how many shoppers to let in.' => 'ระบุจำนวนลูกค้าที่จะให้เข้า',

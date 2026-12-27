@@ -24,7 +24,7 @@ msgstr ""
 msgid "Closed: no new places (sold out). Passes already given stay valid."
 msgstr ""
 
-msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
+msgid "Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them."
 msgstr ""
 
 msgid "Create the waiting room"

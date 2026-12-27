@@ -24,8 +24,8 @@ msgstr "已關閉"
 msgid "Closed: no new places (sold out). Passes already given stay valid."
 msgstr "已關閉：不再發新號碼（售完）。已發出的通行證在到期前仍然有效。"
 
-msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
-msgstr "到 %s 建立免費應用，複製 App ID、Key 與 Secret。通行證以 Secret 簽名，所以只有你的商店能驗證。"
+msgid "Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them."
+msgstr "到 %s 建立免費等候室，複製畫面上的 App ID、Key 與 Secret，並在下方填入相同的等候室名稱。通行證以 Secret 簽名，所以只有你的商店能驗證。"
 
 msgid "Create the waiting room"
 msgstr "建立等候室"

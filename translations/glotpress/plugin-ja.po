@@ -24,8 +24,8 @@ msgstr "終了"
 msgid "Closed: no new places (sold out). Passes already given stay valid."
 msgstr "終了：新しい整理番号は発行しません（完売）。発行済みのパスは期限まで有効です。"
 
-msgid "Create a free app at %s and copy its App ID, Key and Secret. The secret signs the passes, so only your store can check them."
-msgstr "%s で無料のアプリを作成し、App ID・Key・Secret をコピーしてください。パスは Secret で署名されるため、検証できるのはあなたのストアだけです。"
+msgid "Make a free waiting room at %s and copy the App ID, Key and Secret it gives you. Use the same room name below. The secret signs the passes, so only your store can check them."
+msgstr "%s で無料の待合室を作成し、表示された App ID・Key・Secret をコピーしてください。下の「待合室の名前」には同じ名前を入力します。パスは Secret で署名されるため、検証できるのはあなたのストアだけです。"
 
 msgid "Create the waiting room"
 msgstr "待合室を作成"
